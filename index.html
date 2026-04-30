@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>e-nnovation RCM | Medical Billing & Healthcare Staffing — USA & Canada</title>
+<meta name="description" content="e-nnovation RCM delivers expert medical billing, revenue cycle management, and healthcare staffing solutions across the USA and Canada.">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --b:#1e3a8a;--b2:#2563eb;--b3:#3b82f6;--bp:#dbeafe;--bu:#eff6ff;
+  --dk:#0f172a;--dk2:#1e293b;--dk3:#334155;
+  --w:#fff;--off:#f8fafc;--lt:#f1f5f9;--bd:#e2e8f0;
+  --tx:#1e293b;--t2:#475569;--t3:#94a3b8;
+  --gr:linear-gradient(135deg,#1e3a8a,#2563eb);
+  --sh:0 1px 3px rgba(0,0,0,.07);--shm:0 4px 16px rgba(0,0,0,.1);--shl:0 12px 40px rgba(0,0,0,.12)
+}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--w);color:var(--tx);overflow-x:hidden;line-height:1.6}
+::-webkit-scrollbar{width:4px}::-webkit-scrollbar-thumb{background:var(--b2)}
+a{text-decoration:none;color:inherit}
+button{font-family:inherit;cursor:pointer}
+img{display:block;width:100%;object-fit:cover}
+
+/* NAV */
+nav{position:fixed;top:0;width:100%;z-index:990;background:rgba(255,255,255,.97);border-bottom:1px solid var(--bd);backdrop-filter:blur(12px)}
+.ni{max-width:1280px;margin:0 auto;padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:10px;cursor:pointer}
+.lm{width:40px;height:40px;background:var(--gr);border-radius:9px;display:flex;align-items:center;justify-content:center;font-weight:900;color:#fff;font-size:.8rem;flex-shrink:0;letter-spacing:-.5px}
+.lt2 strong{display:block;font-size:.93rem;font-weight:800;color:var(--dk);line-height:1.2}
+.lt2 span{font-size:.56rem;color:var(--b2);letter-spacing:1.8px;text-transform:uppercase;font-weight:600}
+.nl{display:flex;align-items:center;gap:.15rem;list-style:none}
+.nl>li{position:relative}
+.nl>li>a,.nl>li>button{font-size:.81rem;font-weight:500;color:var(--t2);padding:8px 11px;border-radius:6px;transition:.2s;background:none;border:none;display:flex;align-items:center;gap:4px}
+.nl>li>a:hover,.nl>li>button:hover{color:var(--b2);background:var(--bu)}
+.ddt i{font-size:.58rem;transition:.3s}
+.ddt.on i{transform:rotate(180deg)}
+.dd{position:absolute;top:calc(100%+7px);left:0;background:#fff;border:1px solid var(--bd);border-radius:14px;box-shadow:var(--shl);min-width:210px;padding:7px;display:none;z-index:200}
+.dd.on{display:block}
+.ddw{min-width:560px;padding:18px;display:none;grid-template-columns:1fr 1fr 1fr}
+.ddw.on{display:grid}
+.ddc h5{font-size:.66rem;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:1.5px;padding:4px 8px;margin-bottom:3px}
+.ddi{display:flex;align-items:center;gap:8px;padding:7px 9px;border-radius:6px;transition:.2s;cursor:pointer}
+.ddi:hover{background:var(--bu)}
+.ddi .ic{width:28px;height:28px;background:var(--bu);border-radius:6px;display:flex;align-items:center;justify-content:center;color:var(--b2);font-size:.72rem;flex-shrink:0}
+.ddi strong{display:block;font-size:.78rem;font-weight:600;color:var(--tx)}
+.ddi small{font-size:.68rem;color:var(--t3)}
+.ncta{background:var(--gr)!important;color:#fff!important;padding:8px 18px!important;border-radius:18px!important;font-weight:600!important}
+.hbg{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+.hbg span{width:22px;height:2px;background:var(--t2);display:block;border-radius:2px}
+.mob{display:none;position:fixed;inset:0;background:#fff;z-index:989;flex-direction:column;align-items:center;justify-content:center;gap:2rem;padding:80px 5% 40px}
+.mob.open{display:flex}
+.mob a,.mob button{font-size:1.1rem;font-weight:700;color:var(--dk);background:none;border:none}
+
+.page{display:none}.page.active{display:block}
+
+/* BTNS */
+.btn{display:inline-flex;align-items:center;gap:7px;font-size:.87rem;font-weight:600;border-radius:22px;padding:12px 24px;transition:.25s;border:none;cursor:pointer;font-family:inherit;line-height:1;text-decoration:none}
+.bp{background:var(--gr);color:#fff}.bp:hover{opacity:.9;transform:translateY(-2px);box-shadow:0 8px 22px rgba(37,99,235,.3)}
+.bo{background:#fff;color:var(--b2);border:2px solid var(--b2)}.bo:hover{background:var(--b2);color:#fff;transform:translateY(-2px)}
+.bw{background:#fff;color:var(--b)}.bw:hover{background:var(--bu);transform:translateY(-2px)}
+.blg{padding:14px 30px;font-size:.94rem}
+.bsm{padding:7px 14px;font-size:.76rem}
+
+/* HERO */
+.hero{padding:116px 5% 78px;background:linear-gradient(160deg,#eff6ff 0%,#fff 50%);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-120px;right:-120px;width:580px;height:580px;background:radial-gradient(circle,rgba(37,99,235,.05),transparent 65%);border-radius:50%;pointer-events:none}
+.hgrid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:4.5rem;align-items:center}
+.hbadge{display:inline-flex;align-items:center;gap:7px;background:var(--bp);border:1px solid #bfdbfe;color:var(--b);padding:6px 13px;border-radius:20px;font-size:.73rem;font-weight:600;margin-bottom:1.3rem}
+.hero h1{font-size:clamp(2rem,3.8vw,3.2rem);font-weight:900;color:var(--dk);line-height:1.16;margin-bottom:.95rem;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;background:var(--gr);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hlead{font-size:.97rem;color:var(--t2);line-height:1.75;margin-bottom:1.5rem;max-width:480px}
+.hflags{display:flex;align-items:center;gap:9px;background:#fff;border:2px solid var(--bd);border-radius:11px;padding:10px 15px;margin-bottom:1.6rem;width:fit-content;box-shadow:var(--sh)}
+.hfl{display:flex;align-items:center;gap:5px;font-size:.79rem;font-weight:700;color:var(--t2)}
+.hact{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:2.2rem}
+.hstats{display:flex;gap:2rem;padding-top:1.8rem;border-top:1px solid var(--bd)}
+.hsi strong{display:block;font-size:1.65rem;font-weight:900;color:var(--dk);line-height:1}
+.hsi small{font-size:.72rem;color:var(--t3)}
+
+/* HERO VISUAL — real image collage */
+.hvisual{position:relative}
+.img-collage{position:relative;height:480px}
+.img-main{border-radius:18px;overflow:hidden;height:320px;box-shadow:var(--shl)}
+.img-main img{height:100%;object-fit:cover}
+.img-float{position:absolute;border-radius:14px;overflow:hidden;box-shadow:var(--shl);border:3px solid #fff}
+.img-float-1{width:160px;height:160px;bottom:0;left:0}
+.img-float-2{width:180px;height:145px;bottom:20px;right:-20px;border-color:var(--b2)}
+.kpi-pill{position:absolute;top:30px;right:-30px;background:#fff;border:1px solid var(--bd);border-radius:12px;padding:12px 16px;box-shadow:var(--shm);min-width:170px}
+.kpi-pill-label{font-size:.68rem;font-weight:700;color:var(--t3);text-transform:uppercase;letter-spacing:.8px;margin-bottom:4px}
+.kpi-pill-val{font-size:1.4rem;font-weight:800;color:var(--dk);line-height:1;margin-bottom:4px}
+.kpi-bar{height:5px;background:var(--lt);border-radius:3px;overflow:hidden}
+.kpi-fill{height:100%;background:var(--gr);border-radius:3px;animation:bf 1.8s ease forwards}
+@keyframes bf{from{width:0}}
+.kpi-note{font-size:.67rem;color:var(--t3);margin-top:3px}
+.ttags{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}
+.tt{display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:14px;font-size:.67rem;font-weight:600;background:var(--bu);color:var(--b);border:1px solid #bfdbfe}
+
+/* MARQUEE */
+.mbar{background:var(--dk);padding:12px 0;overflow:hidden}
+.mqo{position:relative;overflow:hidden}
+.mqo::before,.mqo::after{content:'';position:absolute;top:0;width:60px;height:100%;z-index:2;pointer-events:none}
+.mqo::before{left:0;background:linear-gradient(to right,var(--dk),transparent)}
+.mqo::after{right:0;background:linear-gradient(to left,var(--dk),transparent)}
+.mqt{display:flex;animation:mq 28s linear infinite;width:max-content}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mqi{display:flex;align-items:center;gap:6px;padding:0 20px;color:rgba(255,255,255,.7);font-size:.77rem;font-weight:500;white-space:nowrap;border-right:1px solid rgba(255,255,255,.1)}
+.mqi i{color:var(--b3);font-size:.74rem}
+
+/* STATS */
+.statsbar{background:var(--gr);padding:42px 5%}
+.sgrid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.14);border-radius:12px;overflow:hidden}
+.si{background:rgba(255,255,255,.07);padding:24px 18px;text-align:center}
+.sv{font-size:2rem;font-weight:800;color:#fff;line-height:1;margin-bottom:4px}
+.sl{font-size:.77rem;color:rgba(255,255,255,.7)}
+
+/* SECTIONS */
+section{padding:78px 5%}
+.sw{max-width:1280px;margin:0 auto}
+.sh{margin-bottom:42px}
+.sh.ctr{text-align:center}
+.sh.ctr .shsub{margin:0 auto}
+.ey{display:inline-block;font-size:.67rem;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;color:var(--b2);margin-bottom:8px}
+.sht{font-size:clamp(1.75rem,3vw,2.35rem);font-weight:800;color:var(--dk);line-height:1.25;letter-spacing:-.025em;margin-bottom:10px}
+.sht em{font-style:normal;background:var(--gr);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.shsub{font-size:.93rem;color:var(--t2);line-height:1.75;max-width:550px}
+.boff{background:var(--off)}
+
+/* SERVICES */
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:1px;background:var(--bd);border:1px solid var(--bd);border-radius:16px;overflow:hidden}
+.sc{background:#fff;padding:24px;transition:.25s;position:relative;overflow:hidden}
+.sc::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--gr);transform:scaleX(0);transition:.3s;transform-origin:left}
+.sc:hover{background:var(--bu)}.sc:hover::after{transform:scaleX(1)}
+.sc:hover .sic{background:var(--b2);color:#fff}
+.sic{width:44px;height:44px;background:var(--bu);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--b2);font-size:1rem;margin-bottom:13px;transition:.2s;flex-shrink:0}
+.sc h3{font-size:.93rem;font-weight:700;color:var(--dk);margin-bottom:6px}
+.sc p{font-size:.8rem;color:var(--t2);line-height:1.63;margin-bottom:11px}
+.stags{display:flex;flex-wrap:wrap;gap:4px}
+.stag{background:var(--lt);color:var(--t2);font-size:.64rem;padding:2px 7px;border-radius:4px;font-weight:600;border:1px solid var(--bd)}
+
+/* IMAGE CARDS */
+.img-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.img-card{border-radius:14px;overflow:hidden;border:1px solid var(--bd);transition:.3s;background:#fff}
+.img-card:hover{transform:translateY(-5px);box-shadow:var(--shl);border-color:#bfdbfe}
+.img-card .img-wrap{height:220px;overflow:hidden;position:relative}
+.img-card .card-body{padding:18px 20px}
+.img-card .card-tag{display:inline-block;background:var(--bu);color:var(--b);font-size:.67rem;padding:3px 9px;border-radius:5px;font-weight:700;border:1px solid #bfdbfe;margin-bottom:8px}
+.img-card h3{font-size:1rem;font-weight:700;color:var(--dk);margin-bottom:5px}
+.img-card p{font-size:.8rem;color:var(--t2);line-height:1.6}
+.img-card .card-meta{font-size:.75rem;color:var(--b2);font-weight:600;margin-top:8px}
+/* DOCTOR CARDS */
+.doc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.doc-card{border-radius:14px;overflow:hidden;border:1px solid var(--bd);transition:.3s;background:#fff;text-align:center}
+.doc-card:hover{transform:translateY(-5px);box-shadow:var(--shl);border-color:#bfdbfe}
+.doc-img{height:220px;overflow:hidden;position:relative}
+.doc-info{padding:16px}
+.doc-info h3{font-size:.97rem;font-weight:700;color:var(--dk);margin-bottom:3px}
+.doc-info span{font-size:.78rem;color:var(--b2);font-weight:600;display:block;margin-bottom:8px}
+.doc-info p{font-size:.79rem;color:var(--t2);line-height:1.6}
+.doc-socials{display:flex;justify-content:center;gap:6px;margin-top:10px}
+.doc-socials a{width:30px;height:30px;border-radius:7px;background:var(--bu);display:flex;align-items:center;justify-content:center;color:var(--b2);font-size:.75rem;transition:.2s}
+.doc-socials a:hover{background:var(--b2);color:#fff}
+/* CSS VISUAL CARDS — replaces broken images */
+.vis-card{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;text-align:center;padding:20px}
+.vis-card .vc-bg{position:absolute;inset:0;opacity:.12}
+.vis-card .vc-icon{font-size:2.8rem;margin-bottom:10px;position:relative;z-index:1}
+.vis-card .vc-title{font-size:.9rem;font-weight:800;position:relative;z-index:1;line-height:1.3}
+.vis-card .vc-sub{font-size:.72rem;position:relative;z-index:1;margin-top:5px;opacity:.85;line-height:1.4}
+.vis-card .vc-badge{position:relative;z-index:1;margin-top:10px;font-size:.68rem;font-weight:700;padding:3px 10px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.15)}
+.vc-stat{position:absolute;bottom:12px;right:12px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:6px 10px;z-index:1;text-align:center}
+.vc-stat strong{display:block;font-size:1.1rem;font-weight:900;color:#fff;line-height:1}
+.vc-stat small{font-size:.6rem;color:rgba(255,255,255,.8)}
+/* Person avatar for team cards */
+.person-vis{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:16px;position:relative;overflow:hidden}
+.person-bg{position:absolute;inset:0}
+.person-avatar{width:90px;height:90px;border-radius:50%;background:rgba(255,255,255,.2);border:3px solid rgba(255,255,255,.4);display:flex;align-items:center;justify-content:center;font-size:2rem;font-weight:900;color:#fff;position:relative;z-index:1;margin-bottom:8px;text-transform:uppercase}
+.person-name-tag{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:6px 12px;position:relative;z-index:1;text-align:center}
+.person-name-tag strong{display:block;color:#fff;font-size:.82rem;font-weight:800}
+.person-name-tag small{color:rgba(255,255,255,.8);font-size:.68rem}
+
+/* SPECIALTIES */
+.specgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:1px;background:var(--bd);border:1px solid var(--bd);border-radius:14px;overflow:hidden}
+.spcard{background:#fff;padding:18px 14px;text-align:center;transition:.25s;cursor:default;position:relative;overflow:hidden}
+.spcard:hover{background:var(--bu)}
+.spcard:hover .spico{background:var(--b2);color:#fff}
+.spico{width:42px;height:42px;background:var(--bu);border-radius:9px;display:flex;align-items:center;justify-content:center;color:var(--b2);font-size:1rem;margin:0 auto 9px;transition:.2s}
+.spcard span{font-size:.78rem;font-weight:600;color:var(--t2)}
+
+/* PROCESS */
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;max-width:1280px;margin:0 auto;position:relative}
+.proc::before{content:'';position:absolute;top:31px;left:calc(12.5%+20px);right:calc(12.5%+20px);height:2px;background:#bfdbfe}
+.pstep{text-align:center;position:relative;z-index:1}
+.pnum{width:62px;height:62px;background:#fff;border:3px solid #bfdbfe;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:1.1rem;font-weight:800;color:var(--b2);box-shadow:0 0 0 6px #fff}
+.pstep.on .pnum{background:var(--b2);border-color:var(--b2);color:#fff}
+.pstep h4{font-size:.87rem;font-weight:700;color:var(--dk);margin-bottom:5px}
+.pstep p{font-size:.78rem;color:var(--t2);line-height:1.6}
+
+/* STAFFING */
+.staff-hero{background:linear-gradient(135deg,var(--dk) 0%,var(--dk2) 100%);padding:96px 5% 68px;position:relative;overflow:hidden}
+.staff-hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Ccircle cx='30' cy='30' r='20'/%3E%3C/g%3E%3C/svg%3E")}
+.staff-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:18px}
+.staff-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:24px;transition:.25s}
+.staff-card:hover{background:rgba(255,255,255,.09);border-color:rgba(59,130,246,.4);transform:translateY(-4px)}
+.staff-card .sic{background:rgba(37,99,235,.2);color:#93c5fd}
+.staff-card h3{color:#fff;font-size:.93rem;font-weight:700;margin-bottom:6px}
+.staff-card p{color:rgba(255,255,255,.65);font-size:.8rem;line-height:1.63}
+.role-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:11px}
+.rtag{background:rgba(37,99,235,.15);color:#93c5fd;font-size:.68rem;padding:2px 8px;border-radius:5px;font-weight:600;border:1px solid rgba(59,130,246,.18)}
+
+/* TESTIMONIALS */
+.testg{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:17px}
+.tc{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:21px;transition:.2s;position:relative}
+.tc:hover{box-shadow:var(--shm);border-color:#bfdbfe}
+.tcq{font-size:2.3rem;color:var(--bp);font-family:Georgia,serif;line-height:1;position:absolute;top:13px;right:16px}
+.tcs{color:#f59e0b;font-size:.78rem;margin-bottom:9px;letter-spacing:2px}
+.tc p{font-size:.83rem;color:var(--t2);line-height:1.72;font-style:italic;margin-bottom:13px}
+.tca{display:flex;align-items:center;gap:10px}
+.tav{width:38px;height:38px;border-radius:50%;background:var(--gr);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:.82rem;flex-shrink:0}
+.tca strong{display:block;font-size:.85rem;font-weight:700;color:var(--dk)}
+.tca small{font-size:.72rem;color:var(--t3)}
+
+/* WHY */
+.wgrid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;max-width:1280px;margin:0 auto}
+.witems{display:flex;flex-direction:column;gap:11px}
+.wi{display:flex;gap:12px;padding:13px;background:#fff;border:1px solid var(--bd);border-radius:11px;transition:.2s}
+.wi:hover{border-color:#bfdbfe;box-shadow:var(--sh)}
+.wic{width:34px;height:34px;min-width:34px;background:var(--bu);border-radius:7px;display:flex;align-items:center;justify-content:center;color:var(--b2);font-size:.82rem}
+.wi h4{font-size:.87rem;font-weight:700;color:var(--dk);margin-bottom:2px}
+.wi p{font-size:.78rem;color:var(--t2);line-height:1.55}
+.pricebox{background:var(--dk);border-radius:16px;padding:28px;color:#fff;position:sticky;top:78px}
+.prate{font-size:1rem;font-weight:700;color:#93c5fd;margin-bottom:4px;line-height:1.4}
+.ptag{color:rgba(255,255,255,.58);font-size:.82rem;margin-bottom:17px}
+.ptiers{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:17px}
+.pt{background:rgba(255,255,255,.07);border-radius:7px;padding:9px}
+.pt strong{display:block;color:#fff;font-size:.82rem;margin-bottom:2px}
+.pt small{color:rgba(255,255,255,.5);font-size:.7rem}
+.pfeats{list-style:none;display:flex;flex-direction:column;gap:7px;margin-bottom:17px}
+.pfeats li{display:flex;align-items:center;gap:7px;font-size:.81rem;color:rgba(255,255,255,.77)}
+.pfeats li i{color:#34d399;font-size:.74rem;flex-shrink:0}
+.pnote{background:rgba(59,130,246,.1);border:1px solid rgba(59,130,246,.2);border-radius:7px;padding:8px 11px;font-size:.74rem;color:#93c5fd;font-weight:600;margin-bottom:15px}
+
+/* FAQ */
+.faqlist{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:6px}
+.fi{background:#fff;border:1px solid var(--bd);border-radius:11px;overflow:hidden;transition:.2s}
+.fi.on{border-color:#bfdbfe;box-shadow:0 0 0 3px rgba(37,99,235,.07)}
+.fq{padding:14px 17px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-weight:600;font-size:.87rem;color:var(--dk);gap:10px;user-select:none}
+.fq i{color:var(--b2);transition:.3s;flex-shrink:0;font-size:.78rem}
+.fi.on .fq i{transform:rotate(45deg)}
+.fans{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.fi.on .fans{max-height:220px}
+.fans p{padding:0 17px 13px;font-size:.84rem;color:var(--t2);line-height:1.7}
+
+/* CONTACT */
+.cgrid{display:grid;grid-template-columns:1fr 1.1fr;gap:42px;align-items:start}
+.cinfo{display:flex;flex-direction:column;gap:10px}
+.crow{display:flex;align-items:flex-start;gap:11px;padding:12px;background:#fff;border:1px solid var(--bd);border-radius:11px;transition:.2s}
+.crow:hover{border-color:#bfdbfe}
+.cico{width:34px;height:34px;min-width:34px;background:var(--bu);border-radius:7px;display:flex;align-items:center;justify-content:center;color:var(--b2);font-size:.82rem;border:1px solid #bfdbfe}
+.crow strong{display:block;font-size:.82rem;font-weight:700;color:var(--dk);margin-bottom:2px}
+.crow span{font-size:.79rem;color:var(--t2)}
+.cform{background:#fff;border:1px solid var(--bd);border-radius:16px;padding:26px;box-shadow:var(--shm)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.fg{margin-bottom:11px}
+.fg label{display:block;font-size:.73rem;font-weight:700;color:var(--t2);margin-bottom:4px;text-transform:uppercase;letter-spacing:.5px}
+.fg input,.fg select,.fg textarea{width:100%;background:var(--off);border:1.5px solid var(--bd);border-radius:7px;padding:10px 11px;font-size:.85rem;color:var(--dk);outline:none;transition:.2s;font-family:inherit}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--b2);background:#fff;box-shadow:0 0 0 3px rgba(37,99,235,.08)}
+.fg textarea{resize:vertical;min-height:95px}
+.fsub{width:100%;padding:12px;background:var(--gr);border:none;border-radius:18px;color:#fff;font-size:.9rem;font-weight:700;cursor:pointer;transition:.2s;font-family:inherit}
+.fsub:hover{opacity:.9;box-shadow:0 8px 22px rgba(37,99,235,.28)}
+
+/* CTA */
+.ctasec{background:var(--dk);padding:72px 5%;text-align:center}
+.ctasec h2{font-size:clamp(1.8rem,3vw,2.4rem);font-weight:800;color:#fff;margin-bottom:10px;letter-spacing:-.025em}
+.ctasec p{color:rgba(255,255,255,.65);font-size:.95rem;max-width:490px;margin:0 auto 20px}
+.ctahl{display:block;font-size:1.05rem;font-weight:700;color:#93c5fd;margin-bottom:20px}
+
+/* COMPLIANCE */
+.compbar{background:var(--off);border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);padding:20px 5%}
+.compinner{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.compbadges{display:flex;gap:10px;flex-wrap:wrap}
+.cbadge{display:flex;align-items:center;gap:5px;background:#fff;border:1px solid var(--bd);border-radius:6px;padding:7px 12px;font-size:.74rem;font-weight:600;color:var(--t2)}
+.cbadge i{color:var(--b2)}
+
+/* PAGE HERO */
+.phero{padding:108px 5% 58px;background:linear-gradient(135deg,var(--dk) 0%,var(--dk2) 100%);text-align:center;position:relative;overflow:hidden}
+.phero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Ccircle cx='30' cy='30' r='20'/%3E%3C/g%3E%3C/svg%3E")}
+.phero-c{position:relative;z-index:1}
+.phero .ey{color:var(--b3)}
+.phero h1{font-size:clamp(2rem,4vw,3rem);font-weight:900;color:#fff;letter-spacing:-.025em;margin-bottom:11px}
+.phero h1 em{font-style:normal;color:var(--b3)}
+.phero p{color:rgba(255,255,255,.65);font-size:1rem;max-width:600px;margin:0 auto}
+
+/* SPEC DETAIL */
+.spdetgrid{display:grid;grid-template-columns:1fr 2fr;gap:2.5rem;align-items:start;max-width:1280px;margin:0 auto}
+.spsidebar{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:20px;position:sticky;top:82px}
+.spsidebar h3{font-size:.87rem;font-weight:700;color:var(--dk);margin-bottom:12px}
+.spnav{display:flex;align-items:center;gap:8px;padding:9px 11px;border-radius:7px;transition:.2s;cursor:pointer;font-size:.8rem;font-weight:500;color:var(--t2)}
+.spnav:hover,.spnav.on{background:var(--bu);color:var(--b2)}
+.spnav i{font-size:.76rem}
+.featgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px}
+.fc{background:var(--off);border:1px solid var(--bd);border-radius:10px;padding:15px}
+.fc h4{font-size:.86rem;font-weight:700;color:var(--dk);margin-bottom:4px}
+.fc p{font-size:.79rem;color:var(--t2);line-height:1.6}
+.resstrip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.ri{background:var(--gr);border-radius:10px;padding:14px;text-align:center}
+.ri strong{display:block;color:#fff;font-size:1.35rem;font-weight:800;line-height:1}
+.ri small{color:rgba(255,255,255,.75);font-size:.7rem;margin-top:3px;display:block}
+
+/* ABOUT */
+.about-vis{border-radius:16px;overflow:hidden;height:380px;position:relative;background:var(--gr);display:flex;align-items:center;justify-content:center}
+.about-vis img{width:100%;height:100%;object-fit:cover;opacity:.7}
+.about-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px;text-align:center;z-index:1}
+.about-overlay strong{font-size:1.2rem;font-weight:800;color:#fff;display:block;margin-bottom:8px}
+.about-overlay p{font-size:.83rem;color:rgba(255,255,255,.8);max-width:260px;line-height:1.6}
+.about-mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px;width:100%;max-width:240px}
+.ams{background:rgba(255,255,255,.14);border-radius:8px;padding:10px;text-align:center;border:1px solid rgba(255,255,255,.15)}
+.ams strong{display:block;color:#fff;font-size:1.1rem;font-weight:800}
+.ams small{color:rgba(255,255,255,.65);font-size:.67rem}
+
+/* FOOTER */
+footer{background:#080f1c;padding:50px 5% 22px}
+.fg2{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:2.5rem;max-width:1280px;margin:0 auto 34px}
+.fbrand p{color:rgba(255,255,255,.44);font-size:.78rem;line-height:1.65;margin:10px 0 13px}
+.fsoc{display:flex;gap:6px}
+.fsoc a{width:31px;height:31px;border-radius:7px;background:rgba(255,255,255,.07);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.5);font-size:.76rem;transition:.2s}
+.fsoc a:hover{background:var(--b2);color:#fff}
+.fcol h4{color:#fff;font-size:.78rem;font-weight:700;margin-bottom:11px;text-transform:uppercase;letter-spacing:.8px}
+.fcol ul{list-style:none;display:flex;flex-direction:column;gap:5px}
+.fcol a{color:rgba(255,255,255,.44);font-size:.78rem;transition:.2s}
+.fcol a:hover{color:#93c5fd;padding-left:4px}
+.fb2{max-width:1280px;margin:0 auto;border-top:1px solid rgba(255,255,255,.06);padding-top:16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px}
+.fb2 p{color:rgba(255,255,255,.36);font-size:.74rem}
+.fb2 a{color:#93c5fd}
+
+#st{position:fixed;bottom:24px;right:24px;width:40px;height:40px;border-radius:50%;background:var(--gr);color:#fff;border:none;cursor:pointer;font-size:.82rem;display:none;align-items:center;justify-content:center;z-index:800;box-shadow:0 4px 14px rgba(37,99,235,.38);transition:.2s}
+#st.show{display:flex}#st:hover{transform:translateY(-2px)}
+.rv{opacity:0;transform:translateY(20px);transition:.6s ease}.rv.vis{opacity:1;transform:translateY(0)}
+.typed::after{content:'|';animation:blink .7s infinite;color:var(--b2)}
+@keyframes blink{50%{opacity:0}}
+.mwrap{position:fixed;inset:0;background:rgba(15,23,42,.7);z-index:1000;display:none;align-items:flex-start;justify-content:center;padding:28px 16px;backdrop-filter:blur(5px);overflow-y:auto}
+.mwrap.open{display:flex}
+.mbox{background:#fff;border-radius:16px;max-width:700px;width:100%;margin:auto;overflow:hidden;position:relative}
+.mcls{position:absolute;top:11px;right:11px;width:30px;height:30px;background:var(--off);border:none;border-radius:50%;cursor:pointer;color:var(--t2);font-size:.8rem;display:flex;align-items:center;justify-content:center;z-index:1}
+
+@media(max-width:1024px){.hgrid,.wgrid{grid-template-columns:1fr;gap:2.5rem}.img-collage{height:360px}.proc{grid-template-columns:repeat(2,1fr)}.proc::before{display:none}.fg2{grid-template-columns:1fr 1fr 1fr}.sgrid{grid-template-columns:repeat(2,1fr)}.spdetgrid{grid-template-columns:1fr}}
+@media(max-width:768px){.nl{display:none}.hbg{display:flex}section{padding:60px 4%}.cgrid{grid-template-columns:1fr}.fg2{grid-template-columns:1fr 1fr}.compinner{flex-direction:column;align-items:flex-start}.sgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.frow,.hstats,.hact{flex-direction:column}.fg2{grid-template-columns:1fr}.hact{align-items:flex-start}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="ni">
+    <div class="logo" onclick="go('home')">
+      <div class="lm">eRCM</div>
+      <div class="lt2"><strong>e-nnovation RCM</strong><span>USA · Canada</span></div>
+    </div>
+    <ul class="nl">
+      <li><a href="#" onclick="go('home')">Home</a></li>
+      <li>
+        <button class="ddt" onclick="tdd(this)">Services <i class="fa fa-chevron-down"></i></button>
+        <div class="dd ddw">
+          <div class="ddc">
+            <h5>Core Services</h5>
+            <div class="ddi" onclick="go('services')"><div class="ic"><i class="fa fa-sync-alt"></i></div><div><strong>Revenue Cycle Mgmt</strong><small>End-to-end RCM</small></div></div>
+            <div class="ddi" onclick="go('services')"><div class="ic"><i class="fa fa-file-medical"></i></div><div><strong>Medical Billing</strong><small>HIPAA compliant</small></div></div>
+            <div class="ddi" onclick="go('services')"><div class="ic"><i class="fa fa-code"></i></div><div><strong>Medical Coding</strong><small>AAPC-certified</small></div></div>
+            <div class="ddi" onclick="go('services')"><div class="ic"><i class="fa fa-id-card"></i></div><div><strong>Credentialing</strong><small>Payer enrollment</small></div></div>
+          </div>
+          <div class="ddc">
+            <h5>Specialized</h5>
+            <div class="ddi" onclick="go('services')"><div class="ic"><i class="fa fa-ban"></i></div><div><strong>Denial Management</strong><small>78% appeal win rate</small></div></div>
+            <div class="ddi" onclick="go('services')"><div class="ic"><i class="fa fa-search-dollar"></i></div><div><strong>AR Recovery</strong><small>Reduce AR 40%</small></div></div>
+            <div class="ddi" onclick="go('services')"><div class="ic"><i class="fa fa-check-circle"></i></div><div><strong>Eligibility Verify</strong><small>Real-time checks</small></div></div>
+            <div class="ddi" onclick="go('services')"><div class="ic"><i class="fa fa-clipboard-check"></i></div><div><strong>Prior Authorization</strong><small>Stop delays</small></div></div>
+          </div>
+          <div class="ddc">
+            <h5>Staffing</h5>
+            <div class="ddi" onclick="go('staffing')"><div class="ic"><i class="fa fa-users"></i></div><div><strong>Healthcare Staffing</strong><small>USA & Canada</small></div></div>
+            <div class="ddi" onclick="go('staffing')"><div class="ic"><i class="fa fa-user-nurse"></i></div><div><strong>Back-Office Staff</strong><small>Bilingual agents</small></div></div>
+            <div class="ddi" onclick="go('staffing')"><div class="ic"><i class="fa fa-briefcase-medical"></i></div><div><strong>RCM Professionals</strong><small>Certified experts</small></div></div>
+            <div class="ddi" onclick="go('contact')"><div class="ic"><i class="fa fa-calendar-check"></i></div><div><strong>Free Consultation</strong><small>Schedule a call</small></div></div>
+          </div>
+        </div>
+      </li>
+      <li>
+        <button class="ddt" onclick="tdd(this)">Specialties <i class="fa fa-chevron-down"></i></button>
+        <div class="dd" style="min-width:195px">
+          <div class="ddi" onclick="go('specialties')"><div class="ic"><i class="fa fa-heartbeat"></i></div><div><strong>Cardiology</strong></div></div>
+          <div class="ddi" onclick="go('specialties')"><div class="ic"><i class="fa fa-bone"></i></div><div><strong>Orthopedics</strong></div></div>
+          <div class="ddi" onclick="go('specialties')"><div class="ic"><i class="fa fa-brain"></i></div><div><strong>Mental Health</strong></div></div>
+          <div class="ddi" onclick="go('specialties')"><div class="ic"><i class="fa fa-ambulance"></i></div><div><strong>Urgent Care</strong></div></div>
+          <div class="ddi" onclick="go('specialties')"><div class="ic"><i class="fa fa-procedures"></i></div><div><strong>Surgery / ASC</strong></div></div>
+          <div class="ddi" onclick="go('specialties')"><div class="ic"><i class="fa fa-star" style="color:var(--b2)"></i></div><div><strong>View All 75+</strong></div></div>
+        </div>
+      </li>
+      <li><a href="#" onclick="go('staffing')">Staffing</a></li>
+      <li><a href="#" onclick="go('about')">About</a></li>
+      <li><a href="#" onclick="go('contact')" class="btn ncta">Free Consultation</a></li>
+    </ul>
+    <button class="hbg" onclick="tmob()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mob" id="mob">
+  <a href="#" onclick="go('home');tmob()">Home</a>
+  <a href="#" onclick="go('services');tmob()">Services</a>
+  <a href="#" onclick="go('specialties');tmob()">Specialties</a>
+  <a href="#" onclick="go('staffing');tmob()">Staffing</a>
+  <a href="#" onclick="go('about');tmob()">About</a>
+  <a href="#" onclick="go('contact');tmob()" class="btn bp">Free Consultation</a>
+</div>
+
+<div class="mwrap" id="mwrap"><div class="mbox"><button class="mcls" id="mcls"><i class="fa fa-times"></i></button><div id="mcont"></div></div></div>
+<button id="st" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fa fa-chevron-up"></i></button>
+
+<!-- ══ HOME ══ -->
+<div id="home" class="page active">
+  <section class="hero">
+    <div class="hgrid">
+      <div>
+        <div class="hbadge"><i class="fa fa-shield-alt"></i> HIPAA Certified &nbsp;·&nbsp; PHIPA Compliant &nbsp;·&nbsp; AAPC Certified</div>
+        <h1>Revenue Cycle That<br>Works <em><span class="typed" id="tw">Harder For You.</span></em></h1>
+        <p class="hlead">e-nnovation RCM delivers full-cycle medical billing, coding, credentialing, AR recovery, and healthcare staffing for practices across the <strong>United States</strong> and <strong>Canada</strong>.</p>
+        <div class="hflags">
+          <div class="hfl"><span style="font-size:1.2rem">🇺🇸</span> United States</div>
+          <div style="color:var(--bd);font-size:1.2rem">|</div>
+          <div class="hfl"><span style="font-size:1.2rem">🇨🇦</span> Canada</div>
+          <div style="font-size:.74rem;color:var(--t3);margin-left:6px">All 50 States · All Provinces</div>
+        </div>
+        <div class="hact">
+          <button onclick="go('contact')" class="btn bp blg"><i class="fa fa-calendar-check"></i> Get Free Practice Audit</button>
+          <button onclick="go('services')" class="btn bo blg"><i class="fa fa-arrow-right"></i> Explore Services</button>
+        </div>
+        <div class="hstats">
+          <div class="hsi"><strong>98.6%</strong><small>Clean Claim Rate</small></div>
+          <div class="hsi"><strong>$180M+</strong><small>Revenue Recovered</small></div>
+          <div class="hsi"><strong>21 Days</strong><small>Avg Days in A/R</small></div>
+          <div class="hsi"><strong>500+</strong><small>Providers Served</small></div>
+        </div>
+      </div>
+      <div class="hvisual rv">
+        <div class="img-collage">
+          <div class="img-main" style="border-radius:18px;overflow:hidden;height:320px;box-shadow:var(--shl)">
+            <div style="width:100%;height:100%;background:linear-gradient(135deg,#1e3a8a 0%,#2563eb 50%,#0d9488 100%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden">
+              <div style="position:absolute;inset:0;opacity:.08;background:repeating-linear-gradient(45deg,transparent,transparent 20px,rgba(255,255,255,.1) 20px,rgba(255,255,255,.1) 40px)"></div>
+              <div style="text-align:center;position:relative;z-index:1;padding:20px">
+                <div style="font-size:3.5rem;margin-bottom:10px">🩺</div>
+                <div style="font-size:1.1rem;font-weight:800;color:#fff;margin-bottom:5px">Medical Billing Experts</div>
+                <div style="font-size:.78rem;color:rgba(255,255,255,.75);margin-bottom:14px">Certified RCM Specialists · USA & Canada</div>
+                <div style="display:flex;gap:12px;justify-content:center">
+                  <div style="background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:9px;padding:10px 14px;text-align:center"><strong style="display:block;color:#fff;font-size:1.3rem;font-weight:900">98.6%</strong><small style="color:rgba(255,255,255,.75);font-size:.65rem">Clean Claims</small></div>
+                  <div style="background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:9px;padding:10px 14px;text-align:center"><strong style="display:block;color:#fff;font-size:1.3rem;font-weight:900">$180M+</strong><small style="color:rgba(255,255,255,.75);font-size:.65rem">Revenue Recovered</small></div>
+                  <div style="background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:9px;padding:10px 14px;text-align:center"><strong style="display:block;color:#fff;font-size:1.3rem;font-weight:900">500+</strong><small style="color:rgba(255,255,255,.75);font-size:.65rem">Providers</small></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="img-float img-float-1">
+            <div style="width:100%;height:100%;background:linear-gradient(135deg,#0f172a,#1e3a8a);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px">
+              <div style="font-size:1.8rem;margin-bottom:6px">🏥</div>
+              <div style="font-size:.72rem;font-weight:700;color:#fff;text-align:center">75+ Specialties</div>
+              <div style="font-size:.64rem;color:rgba(255,255,255,.65);text-align:center;margin-top:2px">USA & Canada</div>
+            </div>
+          </div>
+          <div class="img-float img-float-2">
+            <div style="width:100%;height:100%;background:linear-gradient(135deg,#0d9488,#0f766e);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px">
+              <div style="font-size:1.8rem;margin-bottom:6px">⚕️</div>
+              <div style="font-size:.72rem;font-weight:700;color:#fff;text-align:center">HIPAA & PHIPA</div>
+              <div style="font-size:.64rem;color:rgba(255,255,255,.65);text-align:center;margin-top:2px">Certified Compliant</div>
+            </div>
+          </div>
+          <div class="kpi-pill">
+            <div class="kpi-pill-label">Collection Rate</div>
+            <div class="kpi-pill-val">96.4%</div>
+            <div class="kpi-bar"><div class="kpi-fill" style="width:96.4%"></div></div>
+            <div class="kpi-note">vs 82% industry avg</div>
+          </div>
+        </div>
+        <div class="ttags" style="margin-top:12px"><span class="tt"><i class="fa fa-check-circle"></i> Medicare</span><span class="tt"><i class="fa fa-check-circle"></i> Medicaid</span><span class="tt"><i class="fa fa-check-circle"></i> OHIP</span><span class="tt"><i class="fa fa-check-circle"></i> MSP</span><span class="tt"><i class="fa fa-check-circle"></i> AHCIP</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="mbar"><div class="mqo"><div class="mqt">
+    <span class="mqi"><i class="fa fa-check-circle"></i> Medical Billing & Coding</span><span class="mqi"><i class="fa fa-check-circle"></i> Revenue Cycle Management</span><span class="mqi"><i class="fa fa-check-circle"></i> Denial Management</span><span class="mqi"><i class="fa fa-check-circle"></i> Provider Credentialing</span><span class="mqi"><i class="fa fa-check-circle"></i> AR Recovery</span><span class="mqi"><i class="fa fa-check-circle"></i> Prior Authorization</span><span class="mqi"><i class="fa fa-check-circle"></i> Healthcare Staffing USA & Canada</span><span class="mqi"><i class="fa fa-check-circle"></i> HIPAA & PHIPA Compliant</span><span class="mqi"><i class="fa fa-check-circle"></i> 75+ Specialties</span><span class="mqi"><i class="fa fa-check-circle"></i> EHR Integration</span>
+    <span class="mqi"><i class="fa fa-check-circle"></i> Medical Billing & Coding</span><span class="mqi"><i class="fa fa-check-circle"></i> Revenue Cycle Management</span><span class="mqi"><i class="fa fa-check-circle"></i> Denial Management</span><span class="mqi"><i class="fa fa-check-circle"></i> Provider Credentialing</span><span class="mqi"><i class="fa fa-check-circle"></i> AR Recovery</span><span class="mqi"><i class="fa fa-check-circle"></i> Prior Authorization</span><span class="mqi"><i class="fa fa-check-circle"></i> Healthcare Staffing USA & Canada</span><span class="mqi"><i class="fa fa-check-circle"></i> HIPAA & PHIPA Compliant</span><span class="mqi"><i class="fa fa-check-circle"></i> 75+ Specialties</span><span class="mqi"><i class="fa fa-check-circle"></i> EHR Integration</span>
+  </div></div></div>
+
+  <div class="statsbar rv"><div class="sgrid">
+    <div class="si"><div class="sv" data-t="500" data-s="+">0</div><div class="sl">Providers Served</div></div>
+    <div class="si"><div class="sv" data-t="98" data-s=".6%">0</div><div class="sl">Clean Claim Rate</div></div>
+    <div class="si"><div class="sv" data-t="180" data-s="M+" data-pre="$">0</div><div class="sl">Revenue Recovered</div></div>
+    <div class="si"><div class="sv" data-t="75" data-s="+ Specialties">0</div><div class="sl">Specialties Covered</div></div>
+  </div></div>
+
+  <section class="boff rv"><div class="sw"><div class="sh"><span class="ey">Core Services</span><h2 class="sht">Full-Cycle Revenue Cycle <em>Management</em></h2><p class="shsub">End-to-end billing services by AAPC-certified specialists with deep specialty expertise.</p></div><div class="sg" id="svcHome"></div><div style="text-align:center;margin-top:24px"><button onclick="go('services')" class="btn bp">View All Services <i class="fa fa-arrow-right"></i></button></div></div></section>
+
+  <!-- DOCTORS / SPECIALTIES WITH IMAGES -->
+  <section style="background:#fff" class="rv"><div class="sw">
+    <div class="sh ctr"><span class="ey">Medical Specialties</span><h2 class="sht">Expert Billing for <em>75+ Specialties</em></h2><p class="shsub">Specialty-specific billing teams — not generalists — for every clinical domain.</p></div>
+    <div class="img-grid" id="specImgGrid"></div>
+    <div style="text-align:center;margin-top:24px"><button onclick="go('specialties')" class="btn bp">View All 75+ Specialties <i class="fa fa-arrow-right"></i></button></div>
+  </div></section>
+
+  <section style="background:#fff" class="rv"><div class="sw">
+    <div class="sh ctr"><span class="ey">How It Works</span><h2 class="sht">Onboarded in <em>48 Hours</em></h2><p class="shsub">Zero disruption. We integrate with your existing EHR and have claims submitting in 48 hours.</p></div>
+    <div class="proc">
+      <div class="pstep on"><div class="pnum">1</div><h4>Free Practice Audit</h4><p>We analyze your billing, identify revenue gaps, and deliver a written report at no cost.</p></div>
+      <div class="pstep on"><div class="pnum">2</div><h4>EHR Integration</h4><p>Connect to Epic, Athenahealth, Kareo, PS Suite and 30+ others. No switching needed.</p></div>
+      <div class="pstep on"><div class="pnum">3</div><h4>We Handle Everything</h4><p>Coding, claims, denials, AR, patient billing — managed daily by our certified team.</p></div>
+      <div class="pstep on"><div class="pnum">4</div><h4>Revenue Increases</h4><p>Most practices see measurably higher collections within the first 30 days.</p></div>
+    </div>
+  </div></section>
+
+  <!-- CASE STUDY IMAGES -->
+  <section class="boff rv"><div class="sw">
+    <div class="sh ctr"><span class="ey">Case Studies</span><h2 class="sht">Real Results. <em>Real Practices.</em></h2><p class="shsub">Documented outcomes from practices across the US and Canada.</p></div>
+    <div class="img-grid" id="caseGrid"></div>
+  </div></section>
+
+  <section style="background:#fff" class="rv"><div class="wgrid">
+    <div><span class="ey">Why e-nnovation RCM</span><h2 class="sht" style="margin-bottom:8px">Why 500+ Providers <em>Choose Us</em></h2><p class="shsub" style="margin-bottom:22px">Performance-based pricing. US & Canada expertise. Zero upfront cost.</p>
+    <div class="witems">
+      <div class="wi"><div class="wic"><i class="fa fa-dollar-sign"></i></div><div><h4>Pay Only for Results</h4><p>Performance-based fee — you only pay on what we actually collect. No collection, no charge.</p></div></div>
+      <div class="wi"><div class="wic"><i class="fa fa-user-md"></i></div><div><h4>Specialty-Specific Teams</h4><p>Every client is assigned billers who specialize exclusively in their clinical domain.</p></div></div>
+      <div class="wi"><div class="wic"><i class="fa fa-flag-usa"></i></div><div><h4>US & Canada Expertise</h4><p>Deep CMS/MAC knowledge for US. OHIP, MSP, AHCIP, WSIB for all Canadian provinces.</p></div></div>
+      <div class="wi"><div class="wic"><i class="fa fa-shield-alt"></i></div><div><h4>HIPAA & PHIPA Certified</h4><p>BAA and privacy agreements signed before any data access. SOC-2 aligned security.</p></div></div>
+      <div class="wi"><div class="wic"><i class="fa fa-users"></i></div><div><h4>Healthcare Staffing</h4><p>Bilingual back-office staffing with built-in redundancy for US and Canadian practices.</p></div></div>
+      <div class="wi"><div class="wic"><i class="fa fa-chart-bar"></i></div><div><h4>Real-Time Reporting</h4><p>Live dashboard with collections, AR aging, denial trends and KPIs — always transparent.</p></div></div>
+    </div></div>
+    <div><div class="pricebox">
+      <div style="font-size:.64rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.44);margin-bottom:7px">Performance-Based Pricing</div>
+      <div class="prate">You Only Pay When We Collect.<br>Zero Upfront. Zero Risk.</div>
+      <div class="ptag">Our fee is a % of collected revenue. No collection = no charge, ever.</div>
+      <div class="ptiers">
+        <div class="pt"><strong>High Volume</strong><small>$500K+ monthly</small></div>
+        <div class="pt"><strong>Mid Volume</strong><small>$100K–$500K/mo</small></div>
+        <div class="pt"><strong>Growing Practice</strong><small>Under $100K/mo</small></div>
+        <div class="pt" style="background:rgba(13,148,136,.15);border:1px solid rgba(13,148,136,.25)"><strong style="color:#5eead4">Canada 🇨🇦</strong><small>All provincial plans</small></div>
+      </div>
+      <ul class="pfeats">
+        <li><i class="fa fa-check-circle"></i>Full billing, coding & submission</li>
+        <li><i class="fa fa-check-circle"></i>Denial management & appeals</li>
+        <li><i class="fa fa-check-circle"></i>Credentialing & payer enrollment</li>
+        <li><i class="fa fa-check-circle"></i>AR follow-up & aged recovery</li>
+        <li><i class="fa fa-check-circle"></i>Patient billing & statements</li>
+        <li><i class="fa fa-check-circle"></i>Live reporting dashboard</li>
+        <li><i class="fa fa-check-circle"></i>No setup fees · No contracts</li>
+      </ul>
+      <div class="pnote"><i class="fa fa-info-circle"></i> Rate based on specialty & volume. Request a custom quote.</div>
+      <button onclick="go('contact')" class="btn bw" style="width:100%;justify-content:center"><i class="fa fa-calendar-check"></i> Request Custom Quote</button>
+    </div></div>
+  </div></section>
+
+  <div class="compbar rv"><div class="compinner"><div style="font-size:.82rem;font-weight:700;color:var(--t2)">Certifications & Compliance</div><div class="compbadges"><div class="cbadge"><i class="fa fa-shield-alt"></i> HIPAA Certified</div><div class="cbadge"><i class="fa fa-shield-alt"></i> PHIPA Compliant</div><div class="cbadge"><i class="fa fa-certificate"></i> AAPC Certified</div><div class="cbadge"><i class="fa fa-certificate"></i> CPC & CCS</div><div class="cbadge"><i class="fa fa-lock"></i> SOC-2 Aligned</div><div class="cbadge"><i class="fa fa-file-contract"></i> BAA Every Client</div></div></div></div>
+
+  <!-- TEAM WITH REAL IMAGES -->
+  <section class="boff rv"><div class="sw">
+    <div class="sh ctr"><span class="ey">Our Leadership Team</span><h2 class="sht">The Experts Behind <em>Your Revenue</em></h2><p class="shsub">Certified RCM specialists, coders and billing experts dedicated to your practice's success.</p></div>
+    <div class="doc-grid" id="teamGrid"></div>
+  </div></section>
+
+  <section style="background:#fff" class="rv"><div class="sw"><div class="sh ctr"><span class="ey">Client Reviews</span><h2 class="sht">What Our <em>Clients Say</em></h2><p class="shsub">500+ providers across the US and Canada.</p></div><div class="testg" id="testiHome"></div></div></section>
+
+  <div class="ctasec rv"><h2>Stop Leaving Revenue on the Table.</h2><p>Book a free practice audit and discover exactly how much you're missing.</p><span class="ctahl">Serving All 50 US States 🇺🇸 & All Canadian Provinces 🇨🇦</span><button onclick="go('contact')" class="btn bw blg" style="margin:0 auto"><i class="fa fa-calendar-check"></i> Book Free Audit Today</button></div>
+  <div id="ftHome"></div>
+</div>
+
+<!-- ══ SERVICES ══ -->
+<div id="services" class="page">
+  <div class="phero"><div class="phero-c"><span class="ey">Our Services</span><h1>Complete Revenue Cycle <em>Management</em></h1><p>Every service your practice needs — handled by certified specialists.</p></div></div>
+  <section class="boff"><div class="sw rv"><div class="sh"><span class="ey">Core Services</span><h2 class="sht">End-to-End <em>Billing Solutions</em></h2><p class="shsub">Comprehensive services for US and Canadian practices across all specialties.</p></div><div class="sg" id="svcFull"></div></div></section>
+  <!-- SERVICE IMAGES -->
+  <section style="background:#fff"><div class="sw rv"><div class="sh ctr"><span class="ey">Services in Action</span><h2 class="sht">Real Teams. <em>Real Results.</em></h2><p class="shsub">Our certified billing teams at work for your practice.</p></div><div class="img-grid" id="svcImgGrid"></div></div></section>
+  <div class="ctasec rv"><h2>Ready to Maximize Your Revenue?</h2><p>Get a free audit and see your full potential.</p><button onclick="go('contact')" class="btn bw blg" style="margin:10px auto 0">Get Free Audit</button></div>
+  <div id="ftSvc"></div>
+</div>
+
+<!-- ══ SPECIALTIES ══ -->
+<div id="specialties" class="page">
+  <div class="phero"><div class="phero-c"><span class="ey">Specialties</span><h1>Expert Billing for <em>75+ Specialties</em></h1><p>AAPC-certified billing teams with specialty-specific expertise.</p></div></div>
+  <section class="boff"><div class="sw rv"><div class="sh ctr"><span class="ey">All Specialties</span><h2 class="sht">We Know Your <em>Specialty's Billing</em></h2><p class="shsub">Click any specialty for full details on how we maximize your reimbursements.</p></div><div class="specgrid" id="specFull"></div></div></section>
+  <section style="background:#fff"><div class="sw rv">
+    <div class="spdetgrid">
+      <div class="spsidebar"><h3>Specialties</h3><div id="spSidebar"></div><div style="margin-top:18px;padding:13px;background:var(--bu);border-radius:9px;border:1px solid #bfdbfe"><div style="font-size:.78rem;font-weight:700;color:var(--b);margin-bottom:5px">Don't see your specialty?</div><div style="font-size:.76rem;color:var(--t2);margin-bottom:9px">We cover 75+ specialties.</div><button onclick="go('contact')" class="btn bp bsm" style="width:100%;justify-content:center">Contact Us</button></div></div>
+      <div id="spContent"></div>
+    </div>
+  </div></section>
+  <div id="ftSpec"></div>
+</div>
+
+<!-- ══ STAFFING ══ -->
+<div id="staffing" class="page">
+  <div class="staff-hero">
+    <div style="max-width:1280px;margin:0 auto;position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center" class="rv">
+      <div>
+        <span class="ey" style="color:var(--b3)">Healthcare Staffing</span>
+        <h1 style="font-size:clamp(2rem,4vw,3rem);font-weight:900;color:#fff;margin-bottom:13px;letter-spacing:-.025em">Medical Back-Office <em style="font-style:normal;color:var(--b3)">Staffing</em> for USA & Canada</h1>
+        <p style="color:rgba(255,255,255,.65);font-size:.98rem;line-height:1.75;margin-bottom:20px">Bilingual, HIPAA-trained agents with built-in redundancy. Eliminate turnover risk, get backups for all positions, and ensure your practice never misses a beat.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button onclick="go('contact')" class="btn bp blg"><i class="fa fa-users"></i> Get Staffing Quote</button>
+          <button onclick="go('contact')" class="btn" style="background:rgba(255,255,255,.1);color:#fff;border:2px solid rgba(255,255,255,.2);border-radius:22px;padding:14px 28px;font-size:.92rem;font-weight:600">Work With Us</button>
+        </div>
+      </div>
+      <!-- Staffing visual -->
+      <div style="border-radius:16px;overflow:hidden;height:340px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.4);background:linear-gradient(135deg,#0f172a,#1e3a8a,#0d9488)">
+        <div style="position:absolute;inset:0;opacity:.08;background:repeating-linear-gradient(45deg,transparent,transparent 20px,rgba(255,255,255,.1) 20px,rgba(255,255,255,.1) 40px)"></div>
+        <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;z-index:1">
+          <div style="font-size:3.5rem;margin-bottom:12px">👥</div>
+          <div style="font-size:1.1rem;font-weight:800;color:#fff;margin-bottom:6px;text-align:center">Medical Back-Office Team</div>
+          <div style="font-size:.8rem;color:rgba(255,255,255,.7);text-align:center;margin-bottom:14px">Bilingual · HIPAA-Trained · USA & Canada</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center">
+            <div style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:8px 12px;text-align:center"><strong style="display:block;color:#fff;font-size:1rem;font-weight:900">🇺🇸</strong><small style="color:rgba(255,255,255,.7);font-size:.65rem">USA Placements</small></div>
+            <div style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:8px 12px;text-align:center"><strong style="display:block;color:#fff;font-size:1rem;font-weight:900">🇨🇦</strong><small style="color:rgba(255,255,255,.7);font-size:.65rem">Canada Placements</small></div>
+          </div>
+        </div>
+        <div style="position:absolute;bottom:16px;left:16px;right:16px;display:grid;grid-template-columns:1fr 1fr;gap:8px;z-index:1">
+          <div style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:10px;text-align:center"><strong style="display:block;color:#fff;font-size:1.3rem;font-weight:800">10+</strong><small style="color:rgba(255,255,255,.65);font-size:.68rem">Years Staffing</small></div>
+          <div style="background:rgba(13,148,136,.25);border:1px solid rgba(13,148,136,.35);border-radius:8px;padding:10px;text-align:center"><strong style="display:block;color:#5eead4;font-size:1rem;font-weight:800">0 Turnover</strong><small style="color:rgba(255,255,255,.65);font-size:.68rem">Risk — Backup for all roles</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="boff"><div class="sw rv"><div class="sh ctr"><span class="ey">Staffing Services</span><h2 class="sht">Everything Your Practice <em>Needs Staffed</em></h2><p class="shsub">HIPAA-certified back-office staff with backup for every position.</p></div><div class="staff-cards" id="staffGrid"></div></div></section>
+
+  <!-- TEAM PHOTOS FOR STAFFING -->
+  <section style="background:#fff"><div class="sw rv">
+    <div class="sh ctr"><span class="ey">Our Staffing Team</span><h2 class="sht">The People <em>Behind Your Operations</em></h2><p class="shsub">Dedicated staffing specialists committed to your practice's success.</p></div>
+    <div class="doc-grid" id="staffTeamGrid"></div>
+  </div></section>
+
+  <section style="background:#fff"><div class="sw rv"><div class="sh ctr"><span class="ey">Why Our Staffing is Different</span><h2 class="sht">Built-In Redundancy. <em>Zero Turnover Risk.</em></h2></div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;max-width:1280px;margin:0 auto">
+    <div class="wi" style="flex-direction:column;text-align:center;padding:22px"><div class="wic" style="margin:0 auto 12px"><i class="fa fa-shield-alt"></i></div><h4>HIPAA-Trained Staff</h4><p>All agents are HIPAA-certified before placement.</p></div>
+    <div class="wi" style="flex-direction:column;text-align:center;padding:22px"><div class="wic" style="margin:0 auto 12px"><i class="fa fa-language"></i></div><h4>Bilingual Agents</h4><p>English and Spanish-speaking agents for diverse patient populations.</p></div>
+    <div class="wi" style="flex-direction:column;text-align:center;padding:22px"><div class="wic" style="margin:0 auto 12px"><i class="fa fa-sync-alt"></i></div><h4>Built-in Redundancy</h4><p>Backup staff for every position — your operations never stop.</p></div>
+    <div class="wi" style="flex-direction:column;text-align:center;padding:22px"><div class="wic" style="margin:0 auto 12px"><i class="fa fa-chart-line"></i></div><h4>Full Visibility</h4><p>Daily and weekly performance reports sent directly to you.</p></div>
+  </div></div></section>
+
+  <div class="ctasec rv"><h2>Ready to Build Your Back-Office Team?</h2><p>Get a custom staffing quote for your practice today.</p><button onclick="go('contact')" class="btn bw blg" style="margin:12px auto 0"><i class="fa fa-users"></i> Get Staffing Quote</button></div>
+  <div id="ftStaff"></div>
+</div>
+
+<!-- ══ ABOUT ══ -->
+<div id="about" class="page">
+  <div class="phero"><div class="phero-c"><span class="ey">About Us</span><h1>We Are <em>e-nnovation RCM</em></h1><p>A new standard in medical billing, RCM and healthcare staffing for the USA and Canada.</p></div></div>
+  <section class="boff"><div class="sw rv">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center;margin-bottom:50px">
+      <div class="about-vis">
+        <div style="position:absolute;inset:0;background:linear-gradient(135deg,#1e3a8a,#2563eb,#0d9488);opacity:.9"></div>
+        <div style="position:absolute;inset:0;opacity:.07;background:repeating-linear-gradient(45deg,transparent,transparent 20px,rgba(255,255,255,.15) 20px,rgba(255,255,255,.15) 40px)"></div>
+        <div class="about-overlay">
+          <div style="font-size:3rem;margin-bottom:12px">🏥</div>
+          <strong>e-nnovation RCM</strong>
+          <p>Transforming revenue cycles for US and Canadian healthcare practices</p>
+          <div class="about-mini-stats">
+            <div class="ams"><strong>500+</strong><small>Providers</small></div>
+            <div class="ams"><strong>75+</strong><small>Specialties</small></div>
+            <div class="ams"><strong>🇺🇸</strong><small>50 States</small></div>
+            <div class="ams"><strong>🇨🇦</strong><small>All Provinces</small></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <span class="ey">Our Mission</span>
+        <h2 class="sht" style="margin-bottom:12px">Innovation in Every <em>Revenue Cycle</em></h2>
+        <p style="color:var(--t2);line-height:1.75;margin-bottom:12px">e-nnovation RCM was built to be different. We combine deep clinical billing expertise with modern RCM practices and a results-only pricing model — your practice only pays when we deliver.</p>
+        <p style="color:var(--t2);line-height:1.75;margin-bottom:20px">Our AAPC-certified billers and coders (CPC, CCS, CPC-H) serve practices across all 50 US states and every Canadian province. HIPAA certified for US and PHIPA compliant for Canadian clients.</p>
+        <div style="background:var(--bu);border:1px solid #bfdbfe;border-radius:10px;padding:15px"><div style="font-size:.8rem;font-weight:700;color:var(--b);margin-bottom:9px">Our North American Coverage</div><div style="display:flex;flex-direction:column;gap:6px"><div style="display:flex;align-items:center;gap:7px;font-size:.81rem;color:var(--t2)"><span>🇺🇸</span><strong>United States</strong> — All 50 states, Medicare & Medicaid</div><div style="display:flex;align-items:center;gap:7px;font-size:.81rem;color:var(--t2)"><span>🇨🇦</span><strong>Canada</strong> — ON, BC, AB, SK, MB, NS + all provinces</div></div></div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px">
+      <div style="background:#fff;border:1px solid var(--bd);border-radius:11px;padding:22px;text-align:center"><div style="width:48px;height:48px;background:var(--bu);border-radius:11px;display:flex;align-items:center;justify-content:center;margin:0 auto 13px;color:var(--b2);font-size:1.2rem"><i class="fa fa-bullseye"></i></div><h4 style="font-size:.97rem;font-weight:700;color:var(--dk);margin-bottom:7px">Our Mission</h4><p style="font-size:.81rem;color:var(--t2);line-height:1.65">Provide the highest standards of RCM and help practices achieve their financial goals.</p></div>
+      <div style="background:#fff;border:1px solid var(--bd);border-radius:11px;padding:22px;text-align:center"><div style="width:48px;height:48px;background:var(--bu);border-radius:11px;display:flex;align-items:center;justify-content:center;margin:0 auto 13px;color:var(--b2);font-size:1.2rem"><i class="fa fa-eye"></i></div><h4 style="font-size:.97rem;font-weight:700;color:var(--dk);margin-bottom:7px">Our Vision</h4><p style="font-size:.81rem;color:var(--t2);line-height:1.65">Be the most trusted medical billing and staffing company in North America.</p></div>
+      <div style="background:#fff;border:1px solid var(--bd);border-radius:11px;padding:22px;text-align:center"><div style="width:48px;height:48px;background:var(--bu);border-radius:11px;display:flex;align-items:center;justify-content:center;margin:0 auto 13px;color:var(--b2);font-size:1.2rem"><i class="fa fa-star"></i></div><h4 style="font-size:.97rem;font-weight:700;color:var(--dk);margin-bottom:7px">Our Values</h4><p style="font-size:.81rem;color:var(--t2);line-height:1.65">Professionalism, excellence, integrity, and complete transparency at every step.</p></div>
+    </div>
+    <div style="margin-top:44px"><div class="sh ctr"><span class="ey">Leadership</span><h2 class="sht">Meet the <em>Team</em></h2></div><div class="doc-grid" id="aboutTeamGrid"></div></div>
+  </div></section>
+  <div id="ftAbout"></div>
+</div>
+
+<!-- ══ CONTACT ══ -->
+<div id="contact" class="page">
+  <div class="phero"><div class="phero-c"><span class="ey">Get In Touch</span><h1>Book Your <em>Free Practice Audit</em></h1><p>No commitment. We'll analyze your billing and deliver a written plan — free.</p></div></div>
+  <section class="boff"><div class="sw rv">
+    <div class="cgrid">
+      <div class="cinfo">
+        <div class="crow"><div class="cico"><i class="fa fa-map-marker-alt"></i></div><div><strong>Headquarters</strong><span>Lahore, Punjab, Pakistan</span></div></div>
+        <div class="crow"><div class="cico"><i class="fa fa-envelope"></i></div><div><strong>Business Email</strong><span>info@e-nnovationrcm.com</span></div></div>
+        <div class="crow"><div class="cico"><i class="fa fa-phone"></i></div><div><strong>US Toll-Free</strong><span>+1 (800) 000-0000</span></div></div>
+        <div class="crow"><div class="cico"><i class="fa fa-phone"></i></div><div><strong>Canada</strong><span>+1 (604) 000-0000</span></div></div>
+        <div class="crow"><div class="cico"><i class="fab fa-whatsapp"></i></div><div><strong>WhatsApp</strong><span>Available for quick questions</span></div></div>
+        <div class="crow"><div class="cico"><i class="fa fa-globe"></i></div><div><strong>Coverage</strong><span>United States 🇺🇸 & Canada 🇨🇦 — All Specialties</span></div></div>
+        <!-- Contact visual -->
+        <div style="border-radius:12px;overflow:hidden;height:200px;margin-top:4px;background:linear-gradient(135deg,#0f172a,#1e3a8a);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative">
+          <div style="position:absolute;inset:0;opacity:.07;background:repeating-linear-gradient(45deg,transparent,transparent 15px,rgba(255,255,255,.1) 15px,rgba(255,255,255,.1) 30px)"></div>
+          <div style="font-size:2.5rem;margin-bottom:8px;position:relative;z-index:1">📞</div>
+          <div style="font-size:.88rem;font-weight:800;color:#fff;position:relative;z-index:1">Ready to Help You</div>
+          <div style="font-size:.74rem;color:rgba(255,255,255,.7);position:relative;z-index:1;margin-top:4px;text-align:center;padding:0 20px">Our team responds within 4 business hours</div>
+          <div style="margin-top:12px;display:flex;gap:8px;position:relative;z-index:1">
+            <div style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:7px;padding:5px 10px;font-size:.66rem;font-weight:700;color:#fff">🇺🇸 US</div>
+            <div style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:7px;padding:5px 10px;font-size:.66rem;font-weight:700;color:#fff">🇨🇦 Canada</div>
+          </div>
+        </div>
+        <div style="background:var(--bu);border:1px solid #bfdbfe;border-radius:10px;padding:16px">
+          <h4 style="font-size:.83rem;font-weight:700;color:var(--b);margin-bottom:10px"><i class="fa fa-gift" style="margin-right:5px"></i>Free Audit Includes:</h4>
+          <div style="display:flex;flex-direction:column;gap:6px">
+            <div style="display:flex;align-items:center;gap:6px;font-size:.79rem;color:var(--t2)"><i class="fa fa-check-circle" style="color:var(--b2)"></i>Revenue leakage analysis</div>
+            <div style="display:flex;align-items:center;gap:6px;font-size:.79rem;color:var(--t2)"><i class="fa fa-check-circle" style="color:var(--b2)"></i>Denial rate assessment</div>
+            <div style="display:flex;align-items:center;gap:6px;font-size:.79rem;color:var(--t2)"><i class="fa fa-check-circle" style="color:var(--b2)"></i>AR aging review & recovery plan</div>
+            <div style="display:flex;align-items:center;gap:6px;font-size:.79rem;color:var(--t2)"><i class="fa fa-check-circle" style="color:var(--b2)"></i>90-day improvement roadmap</div>
+            <div style="display:flex;align-items:center;gap:6px;font-size:.79rem;color:var(--t2)"><i class="fa fa-check-circle" style="color:var(--b2)"></i>Zero obligation</div>
+          </div>
+        </div>
+      </div>
+      <div class="cform">
+        <div id="cformInner">
+          <h3 style="font-size:1.08rem;font-weight:700;color:var(--dk);margin-bottom:17px">Book Your Free Consultation</h3>
+          <div class="frow"><div class="fg"><label>First Name *</label><input type="text" id="fn" placeholder="Dr. Sarah"></div><div class="fg"><label>Last Name *</label><input type="text" id="ln" placeholder="Johnson"></div></div>
+          <div class="fg"><label>Business Email *</label><input type="email" id="em" placeholder="billing@yourpractice.com"></div>
+          <div class="fg"><label>Practice Name</label><input type="text" id="pn" placeholder="Johnson Medical Group"></div>
+          <div class="frow">
+            <div class="fg"><label>Country *</label><select id="cy"><option value="">Select Country</option><option>United States</option><option>Canada</option></select></div>
+            <div class="fg"><label>Specialty *</label><select id="spec"><option value="">Select Specialty</option><option>Primary Care</option><option>Cardiology</option><option>Orthopedics</option><option>Mental Health</option><option>Urgent Care</option><option>Surgery / ASC</option><option>Pediatrics</option><option>OB / GYN</option><option>Neurology</option><option>Radiology</option><option>Other</option></select></div>
+          </div>
+          <div class="fg"><label>Service Needed</label><select id="sv"><option value="">Select Service</option><option>Medical Billing & Coding</option><option>Revenue Cycle Management</option><option>Denial Management</option><option>Credentialing</option><option>AR Recovery</option><option>Healthcare Staffing</option><option>Multiple Services</option></select></div>
+          <div class="fg"><label>Message *</label><textarea id="msg" placeholder="Tell us about your current challenges..."></textarea></div>
+          <button class="fsub" onclick="submitForm()"><i class="fa fa-paper-plane"></i> &nbsp;Book Free Consultation</button>
+        </div>
+        <div id="fsuc" style="display:none;text-align:center;padding:28px">
+          <i class="fa fa-check-circle" style="font-size:3rem;color:var(--b2);display:block;margin-bottom:12px"></i>
+          <strong style="font-size:1.1rem;color:var(--dk);display:block;margin-bottom:7px">Request Confirmed!</strong>
+          <p style="color:var(--t2);font-size:.87rem">We'll contact <strong id="sentEm" style="color:var(--b2)"></strong> within 4 business hours.</p>
+        </div>
+      </div>
+    </div>
+  </div></section>
+  <div id="ftCont"></div>
+</div>
+
+<script>
+var SVCS=[
+  {i:'fa-sync-alt',t:'Revenue Cycle Management',d:'End-to-end RCM from charge entry to final payment — every step managed for maximum collections.',tags:['End-to-End RCM','Charge Capture','Payment Posting','Analytics']},
+  {i:'fa-file-medical-alt',t:'Medical Billing & Coding',d:'ICD-10-CM/PCS, CPT, HCPCS coding and claim submission with 98.6% first-pass acceptance rate.',tags:['ICD-10','CPT/HCPCS','CMS-1500','UB-04','ANSI 837']},
+  {i:'fa-ban',t:'Denial Management & Appeals',d:'Systematic denial tracking, root-cause analysis and aggressive appeals — 78% appeal win rate.',tags:['ERA/EOB Analysis','Appeal Letters','Peer-to-Peer','Root Cause Fix']},
+  {i:'fa-id-card',t:'Provider Credentialing',d:'CAQH, CMS Medicare/Medicaid PECOS, and all commercial payer contracts handled end-to-end.',tags:['CAQH','Medicare PECOS','NPI Registry','Commercial Payers']},
+  {i:'fa-search-dollar',t:'AR Follow-Up & Recovery',d:'Systematic follow-up on every aging bucket — 30, 60, 90, 120+ days — until every dollar is collected.',tags:['AR Aging','Insurance Follow-Up','Secondary Billing','Recovery']},
+  {i:'fa-check-circle',t:'Eligibility Verification',d:'Real-time eligibility checks before every encounter. Reduce denials from eligibility errors.',tags:['Real-Time Checks','Benefits Verify','Pre-Auth','Co-pay Collection']},
+  {i:'fa-clipboard-check',t:'Prior Authorization',d:'Fast prior authorization that eliminates treatment delays and protects your authorization revenue.',tags:['PA Management','Insurance Auth','Appeals','Fast Turnaround']},
+  {i:'fa-laptop-medical',t:'EHR & PM Integration',d:'Works with Epic, Athenahealth, Kareo, DrChrono, PS Suite (Canada) and 30+ other systems.',tags:['Epic','Athenahealth','Kareo','eClinicalWorks','PS Suite']},
+  {i:'fa-chart-line',t:'RCM Analytics & Reporting',d:'Real-time dashboard with collections, AR aging, denial trends, provider productivity and KPIs.',tags:['Live Dashboard','Monthly Reports','KPI Benchmarks','Payer Analysis']},
+  {i:'fa-flag-usa',t:'Canadian Billing',d:'OHIP (ON), AHCIP (AB), MSP (BC), SK Health, WSIB and shadow billing — deep provincial expertise.',tags:['OHIP','AHCIP','MSP','SK Health','Shadow Billing','WSIB']},
+  {i:'fa-users',t:'Healthcare Staffing',d:'Bilingual, HIPAA-trained back-office staff with built-in redundancy for US & Canadian practices.',tags:['Billers','Coders','PA Specialists','Patient Coordinators']},
+  {i:'fa-certificate',t:'Medical Coding Services',d:'AAPC-certified coders — ICD-10, CPT, HCPCS, E&M leveling, surgery coding and audit reviews.',tags:['AAPC Certified','E&M Leveling','Surgery Coding','Audit Review']}
+];
+
+var SPECS=[
+  {i:'fa-heartbeat',n:'Cardiology',d:'Cardiac cath, EP studies, device implants, nuclear stress tests — specialty coding with zero missing add-on codes.',res:['↓ 85%','Denial Rate','↑ 45%','Revenue','21 Days','in A/R'],tags:['Cardiac Cath','Device Implants','Nuclear Stress','PQRS']},
+  {i:'fa-bone',n:'Orthopedics',d:'Surgical assist billing, DME supply coding, workers comp claims and joint replacement procedures.',res:['$1.8M','Recovered','96%','DME Capture','↑ 38%','Collections'],tags:['Surgical Assists','DME Billing','Workers Comp','Joint Replacement']},
+  {i:'fa-brain',n:'Mental Health',d:'Behavioral health payer rules, telehealth billing, CPT 90xxx codes and Medi-Cal/Medicaid compliance.',res:['98%','Telehealth Paid','↑ 60%','Revenue','↓ 92%','Write-offs'],tags:['CPT 90xxx','Telehealth','Medi-Cal','Behavioral Health']},
+  {i:'fa-ambulance',n:'Urgent Care',d:'E&M leveling (MDM-based), workers comp, occupational health and high-volume multi-location processing.',res:['↓ 72%','Denial Rate','19 Days','in A/R','$600K','Annual Savings'],tags:['E&M Leveling','Workers Comp','High Volume','Multi-Location']},
+  {i:'fa-procedures',n:'Surgery / ASC',d:'ASC facility billing, implant charge capture, bilateral modifier rules and Medicare crossover claims.',res:['$3.8M','Recovered','99.8%','Implant Capture','97%','Clean Claims'],tags:['ASC Facility','Implant Capture','Bilateral Modifiers','Medicare Crossover']},
+  {i:'fa-stethoscope',n:'Primary Care',d:'E&M coding, Medicare wellness visits, chronic care management (CCM) and preventive care billing.',res:['$1.2M','AR Recovered','↓ 68%','AR Days','↑ 31%','Net Collections'],tags:['E&M Coding','CCM Billing','Medicare AWV','Preventive Care']},
+  {i:'fa-baby',n:'Pediatrics',d:'Pediatric preventive care, well-child visits, vaccine billing, EPSDT Medicaid compliance.',res:['96%','First-Pass Rate','↓ 6%','Denial Rate','24hr','Claim Submission'],tags:['Well-Child','EPSDT','Vaccine Admin','Medicaid']},
+  {i:'fa-venus',n:'OB / GYN',d:'Global maternity billing, antepartum/postpartum coding, surgical GYN procedures and payer bundles.',res:['↑ 34%','Revenue','↓ 78%','Denials','98%','Collection Rate'],tags:['Maternity Global','Antepartum','GYN Surgery','Maternity Bundle']},
+  {i:'fa-microscope',n:'Neurology',d:'EEG/EMG/nerve conduction studies, sleep study billing and complex neurology procedure documentation.',res:['↑ 42%','Revenue','97%','Clean Claims','21 Days','in A/R'],tags:['EEG/EMG','NCS Billing','Sleep Studies','Neurology CPT']},
+  {i:'fa-x-ray',n:'Radiology',d:'Professional and technical component billing, modifier 26/TC and teleradiology billing.',res:['↑ 28%','Revenue','99%','Clean Claims','Same Day','Processing'],tags:['Modifier 26/TC','Professional/Technical','Teleradiology','RVU Optimization']},
+  {i:'fa-running',n:'Physical Therapy',d:'Therapy billing codes (97xxx), functional limitation G-codes, Medicare therapy cap management.',res:['↑ 36%','Revenue','95%','Clean Claims','↓ 65%','Denials'],tags:['CPT 97xxx','G-Codes','Medicare Cap','KX Modifier']},
+  {i:'fa-spa',n:'Dermatology',d:'Mohs surgery billing, skin lesion excision, cosmetic vs. medical procedure distinction.',res:['↑ 31%','Revenue','98%','Clean Claims','↓ 70%','Write-offs'],tags:['Mohs Surgery','Skin Lesions','Cosmetic vs Medical','AAD Compliance']}
+];
+
+var STAFF_ROLES=[
+  {i:'fa-file-invoice-dollar',t:'Medical Billers',d:'Experienced billers for all specialties and payer types. US Medicare/Medicaid and Canadian provincial billing.',roles:['Insurance Billing','Payment Posting','Claim Submission','Secondary Billing']},
+  {i:'fa-code',t:'Medical Coders',d:'AAPC-certified coders (CPC, CCS, CPC-H) with specialty-specific expertise across all clinical domains.',roles:['ICD-10 Coding','CPT/HCPCS','E&M Leveling','Surgery Coding']},
+  {i:'fa-clipboard-check',t:'Prior Auth Specialists',d:'Fast, accurate prior authorization to eliminate treatment delays and protect your revenue.',roles:['PA Submission','Insurance Auth','Appeals','Fast Turnaround']},
+  {i:'fa-phone-alt',t:'Patient Coordinators',d:'Bilingual patient-facing staff for scheduling, registration, insurance verification and patient billing.',roles:['Scheduling','Registration','Insurance Verify','Patient Billing']},
+  {i:'fa-user-check',t:'Credentialing Specialists',d:'End-to-end provider credentialing and payer enrollment for US and Canadian healthcare systems.',roles:['CAQH Setup','Medicare/Medicaid','Commercial Payers','Re-credentialing']},
+  {i:'fa-chart-bar',t:'RCM Analysts',d:'Revenue cycle analysts for reporting, KPI tracking, denial trending and practice performance.',roles:['Revenue Analytics','KPI Reporting','Denial Trending','Performance Mgmt']}
+];
+
+var TESTS=[
+  {nm:'Dr. Robert Chen',role:'Medical Director, Midwest Family Medicine — IL',init:'RC',text:'e-nnovation RCM recovered $1.2M in AR we had written off. Collections increased 31% and our denial rate dropped from 22% to under 3%. Best investment our practice has made.'},
+  {nm:'Dr. Priya Sharma',role:'Managing Partner, HeartCare Cardiology — TX',init:'PS',text:'Their cardiology coder found $380K in missing add-on codes in month one. Annual revenue is up $2.1M. The ROI is extraordinary — far beyond what we expected.'},
+  {nm:'Jennifer Walsh',role:'COO, QuickCare Urgent Care — 5 Locations, OH',init:'JW',text:'800 visits a day across 5 locations and billing was chaos. They replaced our in-house billing, cut denials 72%, and saved us $600K a year. Transition was seamless.'},
+  {nm:'Dr. Amir Hakimi',role:'Lead Physician, Lakeshore Medical Group — ON',init:'AH',text:'Finding a biller who understands OHIP K-codes, WSIB and Canadian shadow billing is nearly impossible. e-nnovation RCM does. Revenue up 28% and $280K recovered.'},
+  {nm:'Dr. Sarah Kim',role:'Owner, Advanced Surgical Institute — FL',init:'SK',text:'$3.8M recovered in year one. Their ASC billing expertise is genuinely unmatched. I recommend them to every ASC owner I know.'},
+  {nm:'Dr. Michael Torres',role:'CEO, Clarity Behavioral Health — CA',init:'MT',text:'Zero to 98% telehealth collection rate in 45 days. Revenue up 60% in 6 months. Their knowledge of Medi-Cal telehealth rules is second to none.'}
+];
+
+var FAQS=[
+  {q:'How does your pricing model work?',a:'We charge a percentage of what we actually collect — nothing more. No collection = no fee. The exact rate depends on your specialty and monthly volume. No setup fees, no long-term contracts, no hidden charges.'},
+  {q:'Do you serve both US and Canadian practices?',a:'Yes. We serve all 50 US states (Medicare, Medicaid, commercial) and all Canadian provinces — OHIP (ON), AHCIP (AB), MSP (BC), SK Health, WSIB, and shadow billing. Deep expertise in both systems.'},
+  {q:'What EHR systems do you integrate with?',a:'Epic, Athenahealth, eClinicalWorks, Kareo, DrChrono, Office Ally, Practice Fusion, NextGen, PS Suite (Canada), and 25+ others. No switching required — we work with your existing system.'},
+  {q:'What is your healthcare staffing service?',a:'We provide HIPAA-trained, bilingual back-office staff — billers, coders, prior auth specialists, patient coordinators — with built-in redundancy. You get backups for every position so operations never stop.'},
+  {q:'How long does onboarding take?',a:'Standard onboarding is complete in 48–72 hours. We integrate with your EHR and have claims submitting within 24 hours of go-live. Zero disruption to your clinical workflow.'},
+  {q:'What happens to denied claims and aged AR?',a:'We audit all denied claims and aged AR at onboarding at no extra cost. Average retrospective recovery in the first 90 days is $180K for practices with existing AR issues.'},
+  {q:'Can we cancel if not satisfied?',a:'30 days written notice, no questions asked. No long-term contracts. Over 95% of our clients stay 3+ years. Average client tenure is 4.7 years.'}
+];
+
+var SPEC_COLORS={
+  'Cardiology':'linear-gradient(135deg,#7c1d1d,#dc2626)',
+  'Orthopedics':'linear-gradient(135deg,#1e3a5f,#2563eb)',
+  'Mental Health':'linear-gradient(135deg,#4a1d96,#7c3aed)',
+  'Urgent Care':'linear-gradient(135deg,#7c2d12,#ea580c)',
+  'Surgery / ASC':'linear-gradient(135deg,#0c4a6e,#0284c7)',
+  'Primary Care':'linear-gradient(135deg,#14532d,#16a34a)',
+  'Pediatrics':'linear-gradient(135deg,#1e40af,#3b82f6)',
+  'OB / GYN':'linear-gradient(135deg,#831843,#db2777)',
+  'Neurology':'linear-gradient(135deg,#3b0764,#7c3aed)',
+  'Radiology':'linear-gradient(135deg,#0f172a,#1e3a8a)',
+  'Physical Therapy':'linear-gradient(135deg,#065f46,#0d9488)',
+  'Dermatology':'linear-gradient(135deg,#713f12,#d97706)'
+};
+var SPEC_ICONS={'Cardiology':'fa-heartbeat','Orthopedics':'fa-bone','Mental Health':'fa-brain','Urgent Care':'fa-ambulance','Surgery / ASC':'fa-procedures','Primary Care':'fa-stethoscope','Pediatrics':'fa-baby','OB / GYN':'fa-venus','Neurology':'fa-microscope','Radiology':'fa-x-ray','Physical Therapy':'fa-running','Dermatology':'fa-spa'};
+var CASE_DATA=[
+  {bg:'linear-gradient(135deg,#1e3a5f,#2563eb)',icon:'fa-clinic-medical',emoji:'🏥',tag:'Primary Care',title:'Family Medicine Group Recovers $1.2M AR',client:'Midwest Family Medicine — IL',desc:'6-provider group with $1.2M in aged AR and 22% Medicare denial rate recovered in 90 days.',result:'+31% Collections',meta:'$1.2M recovered · 90 days'},
+  {bg:'linear-gradient(135deg,#7c1d1d,#dc2626)',icon:'fa-heartbeat',emoji:'❤️',tag:'Cardiology',title:'Cardiology Group Adds $2.1M Annual Revenue',client:'HeartCare Cardiology — TX',desc:'8-cardiologist group losing $175K monthly from undercoding cardiac procedures transformed.',result:'+45% Revenue',meta:'$2.1M added annually'},
+  {bg:'linear-gradient(135deg,#7c2d12,#ea580c)',icon:'fa-ambulance',emoji:'🚑',tag:'Urgent Care',title:'Urgent Care Chain Saves $600K',client:'QuickCare Urgent Care — OH (5 Locations)',desc:'5-location chain with 800+ daily visits and 18% denial rate completely overhauled.',result:'$600K Saved',meta:'72% fewer denials'}
+];
+var SVC_VIS=[
+  {bg:'linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb)',icon:'fa-file-medical-alt',emoji:'📋',title:'Medical Billing Team',sub:'AAPC-certified billers · 24hr claim submission',stat:'98.6%',statLbl:'Clean Claims'},
+  {bg:'linear-gradient(135deg,#064e3b,#065f46,#0d9488)',icon:'fa-sync-alt',emoji:'🔄',title:'Revenue Cycle Management',sub:'End-to-end RCM · Charge entry to final payment',stat:'$180M+',statLbl:'Recovered'},
+  {bg:'linear-gradient(135deg,#3b0764,#4a1d96,#7c3aed)',icon:'fa-ban',emoji:'🛡️',title:'Denial Recovery Specialists',sub:'78% appeal win rate · Aggressive follow-up',stat:'1.4%',statLbl:'Denial Rate'}
+];
+var TEAM_DATA=[
+  {init:'AR',bg:'linear-gradient(135deg,#1e3a8a,#2563eb)',name:'Ahmad Raza',role:'CEO & Co-Founder',bio:'10+ years in healthcare RCM. Former hospital billing director with deep expertise in US and Canadian billing systems.'},
+  {init:'SM',bg:'linear-gradient(135deg,#0d9488,#0f766e)',name:'Sarah Malik',role:'Director of Billing Operations',bio:'AAPC-certified CPC with 8 years of specialty billing expertise across cardiology, surgery and mental health.'},
+  {init:'OS',bg:'linear-gradient(135deg,#4a1d96,#7c3aed)',name:'Omar Sheikh',role:'Head of AR & Denials',bio:'Denial management specialist with $15M+ in recovered revenue for practices across the US.'},
+  {init:'FQ',bg:'linear-gradient(135deg,#7c2d12,#ea580c)',name:'Fatima Qureshi',role:'Canadian Billing Lead',bio:'Provincial billing expert — OHIP, AHCIP, MSP, WSIB, and shadow billing for all Canadian provinces.'}
+];
+
+// ══ RENDER ══
+function svcCard(s){
+  var t='';for(var i=0;i<s.tags.length;i++)t+='<span class="stag">'+s.tags[i]+'</span>';
+  return '<div class="sc"><div class="sic"><i class="fa '+s.i+'"></i></div><h3>'+s.t+'</h3><p>'+s.d+'</p><div class="stags">'+t+'</div></div>';
+}
+
+function specImgCard(n){
+  var bg=SPEC_COLORS[n]||'linear-gradient(135deg,#1e3a8a,#2563eb)';
+  var ico=SPEC_ICONS[n]||'fa-stethoscope';
+  return '<div class="img-card"><div class="img-wrap"><div style="width:100%;height:100%;background:'+bg+';display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:16px"><div style="position:absolute;inset:0;opacity:.08;background:repeating-linear-gradient(45deg,transparent,transparent 15px,rgba(255,255,255,.1) 15px,rgba(255,255,255,.1) 30px)"></div><i class="fa '+ico+'" style="font-size:2.8rem;color:rgba(255,255,255,.9);margin-bottom:10px;position:relative;z-index:1"></i><div style="font-size:.9rem;font-weight:800;color:#fff;position:relative;z-index:1;text-align:center">'+n+'</div><div style="font-size:.7rem;color:rgba(255,255,255,.75);position:relative;z-index:1;margin-top:4px">Specialty Billing</div><div style="position:absolute;bottom:10px;right:10px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.25);border-radius:7px;padding:4px 9px;z-index:1;font-size:.65rem;font-weight:700;color:#fff">AAPC Certified</div></div></div><div class="card-body"><span class="card-tag">Specialty</span><h3>'+n+' Billing</h3><p>AAPC-certified '+n.toLowerCase()+' billing specialists with deep payer expertise for US and Canadian practices.</p><div class="card-meta"><i class="fa fa-arrow-right" style="margin-right:4px"></i>View Details</div></div></div>';
+}
+
+function caseCard(c){
+  return '<div class="img-card"><div class="img-wrap"><div style="width:100%;height:100%;background:'+c.bg+';display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:16px"><div style="position:absolute;inset:0;opacity:.07;background:repeating-linear-gradient(45deg,transparent,transparent 15px,rgba(255,255,255,.1) 15px,rgba(255,255,255,.1) 30px)"></div><div style="font-size:2.8rem;margin-bottom:8px;position:relative;z-index:1">'+c.emoji+'</div><div style="font-size:.88rem;font-weight:800;color:#fff;text-align:center;position:relative;z-index:1;line-height:1.3;padding:0 8px">'+c.title+'</div><div style="position:absolute;bottom:10px;left:10px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.25);border-radius:7px;padding:4px 10px;font-size:.66rem;font-weight:700;color:#fff;z-index:1">'+c.tag+'</div><div style="position:absolute;top:10px;right:10px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.25);border-radius:7px;padding:4px 10px;font-size:.66rem;font-weight:700;color:#fff;z-index:1">Case Study</div></div></div><div class="card-body"><span class="card-tag">'+c.tag+'</span><h3>'+c.title+'</h3><p style="font-size:.77rem;color:var(--b2);font-weight:600;margin-bottom:5px">'+c.client+'</p><p>'+c.desc+'</p><div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px"><span style="background:var(--bu);color:var(--b);font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:5px;border:1px solid #bfdbfe">'+c.result+'</span><span style="font-size:.72rem;color:var(--t3)">'+c.meta+'</span></div></div></div>';
+}
+
+function svcImgCard(s){
+  return '<div class="img-card"><div class="img-wrap"><div style="width:100%;height:100%;background:'+s.bg+';display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:16px"><div style="position:absolute;inset:0;opacity:.08;background:repeating-linear-gradient(45deg,transparent,transparent 15px,rgba(255,255,255,.1) 15px,rgba(255,255,255,.1) 30px)"></div><div style="font-size:2.5rem;margin-bottom:9px;position:relative;z-index:1">'+s.emoji+'</div><div style="font-size:.9rem;font-weight:800;color:#fff;position:relative;z-index:1;text-align:center">'+s.title+'</div><div style="font-size:.72rem;color:rgba(255,255,255,.75);position:relative;z-index:1;margin-top:4px;text-align:center">'+s.sub+'</div><div style="position:absolute;bottom:10px;right:10px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.25);border-radius:7px;padding:5px 10px;z-index:1;text-align:center"><strong style="display:block;color:#fff;font-size:1rem;font-weight:900;line-height:1">'+s.stat+'</strong><small style="color:rgba(255,255,255,.75);font-size:.6rem">'+s.statLbl+'</small></div></div></div><div class="card-body"><h3>'+s.title+'</h3><p>'+s.sub+'</p></div></div>';
+}
+
+function teamCard(m){
+  return '<div class="doc-card"><div class="doc-img"><div style="width:100%;height:100%;background:'+m.bg+';display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:16px"><div style="position:absolute;inset:0;opacity:.08;background:repeating-linear-gradient(45deg,transparent,transparent 15px,rgba(255,255,255,.1) 15px,rgba(255,255,255,.1) 30px)"></div><div style="width:80px;height:80px;border-radius:50%;background:rgba(255,255,255,.2);border:3px solid rgba(255,255,255,.4);display:flex;align-items:center;justify-content:center;font-size:1.8rem;font-weight:900;color:#fff;position:relative;z-index:1;margin-bottom:10px;text-transform:uppercase">'+m.init+'</div><div style="background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:6px 12px;position:relative;z-index:1;text-align:center"><strong style="display:block;color:#fff;font-size:.82rem;font-weight:800">'+m.name+'</strong><small style="color:rgba(255,255,255,.8);font-size:.68rem">'+m.role+'</small></div></div></div><div class="doc-info"><h3>'+m.name+'</h3><span>'+m.role+'</span><p>'+m.bio+'</p><div class="doc-socials"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fa fa-envelope"></i></a></div></div></div>';
+}
+
+function staffCard(s){
+  var r='';for(var i=0;i<s.roles.length;i++)r+='<span class="rtag">'+s.roles[i]+'</span>';
+  return '<div class="staff-card"><div style="width:44px;height:44px;background:rgba(37,99,235,.2);border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:13px"><i class="fa '+s.i+'" style="color:#93c5fd;font-size:1rem"></i></div><h3>'+s.t+'</h3><p>'+s.d+'</p><div class="role-row">'+r+'</div></div>';
+}
+
+function ftrHTML(){
+  return '<footer><div class="fg2"><div class="fbrand"><div style="display:flex;align-items:center;gap:9px;margin-bottom:5px"><div class="lm">eRCM</div><div class="lt2"><strong style="color:#fff">e-nnovation RCM</strong><span>USA · Canada</span></div></div><p>Full-cycle medical billing, RCM and healthcare staffing for US and Canadian practices. Performance-based pricing. 500+ providers. 75+ specialties.</p><div class="fsoc"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-facebook-f"></i></a></div></div><div class="fcol"><h4>Services</h4><ul><li><a href="#" onclick="go(\'services\')">Revenue Cycle Mgmt</a></li><li><a href="#" onclick="go(\'services\')">Medical Billing</a></li><li><a href="#" onclick="go(\'services\')">Denial Management</a></li><li><a href="#" onclick="go(\'services\')">Credentialing</a></li><li><a href="#" onclick="go(\'services\')">AR Recovery</a></li></ul></div><div class="fcol"><h4>Staffing</h4><ul><li><a href="#" onclick="go(\'staffing\')">Healthcare Staffing</a></li><li><a href="#" onclick="go(\'staffing\')">Medical Billers</a></li><li><a href="#" onclick="go(\'staffing\')">Medical Coders</a></li><li><a href="#" onclick="go(\'staffing\')">PA Specialists</a></li><li><a href="#" onclick="go(\'staffing\')">Work With Us</a></li></ul></div><div class="fcol"><h4>Specialties</h4><ul><li><a href="#" onclick="go(\'specialties\')">Cardiology</a></li><li><a href="#" onclick="go(\'specialties\')">Orthopedics</a></li><li><a href="#" onclick="go(\'specialties\')">Mental Health</a></li><li><a href="#" onclick="go(\'specialties\')">Surgery / ASC</a></li><li><a href="#" onclick="go(\'specialties\')">View All 75+</a></li></ul></div><div class="fcol"><h4>Contact</h4><ul><li><a href="#">Lahore, Pakistan</a></li><li><a href="mailto:info@e-nnovationrcm.com">info@e-nnovationrcm.com</a></li><li><a href="#">+1 (800) 000-0000 US</a></li><li><a href="#">+1 (604) 000-0000 CA</a></li><li><a href="#" onclick="go(\'contact\')">Book Free Audit</a></li></ul></div></div><div class="fb2"><p>&copy; 2025 e-nnovation RCM. All Rights Reserved. HIPAA Certified &middot; PHIPA Compliant.</p><p><a href="mailto:info@e-nnovationrcm.com">info@e-nnovationrcm.com</a></p></div></footer>';
+}
+
+function renderSpecContent(){
+  var nav='';
+  for(var i=0;i<SPECS.length;i++){
+    var cls=i===0?'spnav on':'spnav';
+    nav+='<div class="'+cls+'" onclick="showSpec('+i+',this)"><i class="fa '+SPECS[i].i+'"></i> '+SPECS[i].n+'</div>';
+  }
+  var sb=document.getElementById('spSidebar');
+  if(sb)sb.innerHTML=nav;
+  showSpec(0,null);
+}
+
+function showSpec(idx,el){
+  document.querySelectorAll('.spnav').forEach(function(n){n.classList.remove('on');});
+  if(el)el.classList.add('on');
+  var s=SPECS[idx];
+  var res='';
+  for(var i=0;i<s.res.length;i+=2){
+    res+='<div class="ri"><strong>'+s.res[i]+'</strong><small>'+s.res[i+1]+'</small></div>';
+  }
+  var tags='';
+  for(var i=0;i<s.tags.length;i++){
+    tags+='<span class="stag">'+s.tags[i]+'</span>';
+  }
+  var specImg='<div style="width:100%;height:100%;background:'+( SPEC_COLORS[s.n]||'linear-gradient(135deg,#1e3a8a,#2563eb)')+';display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden"><div style="position:absolute;inset:0;opacity:.08;background:repeating-linear-gradient(45deg,transparent,transparent 15px,rgba(255,255,255,.1) 15px,rgba(255,255,255,.1) 30px)"></div><i class="fa '+s.i+'" style="font-size:3.5rem;color:rgba(255,255,255,.9);position:relative;z-index:1"></i><div style="font-size:.9rem;font-weight:800;color:#fff;margin-top:10px;position:relative;z-index:1">'+s.n+' Billing</div><div style="font-size:.72rem;color:rgba(255,255,255,.75);margin-top:4px;position:relative;z-index:1">USA & Canada · AAPC Certified</div></div>';
+  var sc=document.getElementById('spContent');
+  if(!sc)return;
+  sc.innerHTML=
+    '<div style="border-radius:14px;overflow:hidden;height:220px;margin-bottom:22px">'+
+      specImg+
+    '</div>'+
+    '<div style="display:flex;align-items:center;gap:13px;margin-bottom:18px">'+
+      '<div style="width:48px;height:48px;background:var(--bu);border-radius:11px;display:flex;align-items:center;justify-content:center;color:var(--b2);font-size:1.25rem;flex-shrink:0"><i class="fa '+s.i+'"></i></div>'+
+      '<div><h2 style="font-size:1.35rem;font-weight:800;color:var(--dk);letter-spacing:-.02em">'+s.n+' Billing</h2>'+
+      '<div style="display:flex;gap:5px;margin-top:4px">'+tags+'</div></div>'+
+    '</div>'+
+    '<p style="color:var(--t2);font-size:.91rem;line-height:1.75;margin-bottom:18px">'+s.d+'</p>'+
+    '<div class="resstrip">'+res+'</div>'+
+    '<div class="featgrid">'+
+      '<div class="fc"><h4>What We Handle</h4><p>Every claim, code, denial and follow-up for '+s.n.toLowerCase()+' practices across the US and Canada — managed daily by certified specialists.</p></div>'+
+      '<div class="fc"><h4>Payer Expertise</h4><p>Medicare, Medicaid, all commercial payers. Canadian provincial plans including OHIP, AHCIP and MSP for '+s.n.toLowerCase()+'.</p></div>'+
+      '<div class="fc"><h4>Documentation Support</h4><p>We ensure documentation supports medical necessity and maximizes reimbursement codes for '+s.n.toLowerCase()+'.</p></div>'+
+      '<div class="fc"><h4>Reporting & KPIs</h4><p>Monthly performance reports with denial analysis, collection trends and benchmarks vs specialty averages.</p></div>'+
+    '</div>'+
+    '<div style="text-align:center;margin-top:18px">'+
+      '<button onclick="go(\'contact\')" class="btn bp blg"><i class="fa fa-calendar-check"></i> Get '+s.n+' Billing Quote</button>'+
+    '</div>';
+}
+
+function renderAll(){
+  var sh=document.getElementById('svcHome');
+  if(sh){var h='';for(var i=0;i<6;i++)h+=svcCard(SVCS[i]);sh.innerHTML=h;}
+  var sf=document.getElementById('svcFull');
+  if(sf){var h='';for(var i=0;i<SVCS.length;i++)h+=svcCard(SVCS[i]);sf.innerHTML=h;}
+
+  var specNames=['Cardiology','Orthopedics','Mental Health','Urgent Care','Surgery / ASC','Primary Care'];
+  var sig=document.getElementById('specImgGrid');
+  if(sig){var h='';for(var i=0;i<specNames.length;i++)h+=specImgCard(specNames[i],SPEC_IMGS[specNames[i]]);sig.innerHTML=h;}
+
+  var spf=document.getElementById('specFull');
+  if(spf){var h='';for(var i=0;i<SPECS.length;i++)h+='<div class="spcard"><div class="spico"><i class="fa '+SPECS[i].i+'"></i></div><span>'+SPECS[i].n+'</span></div>';spf.innerHTML=h;}
+
+  var cg=document.getElementById('caseGrid');
+  if(cg){var h='';for(var i=0;i<CASE_IMGS.length;i++)h+=caseCard(CASE_IMGS[i]);cg.innerHTML=h;}
+
+  var svig=document.getElementById('svcImgGrid');
+  if(svig){var h='';for(var i=0;i<SVC_IMGS.length;i++)h+=svcImgCard(SVC_IMGS[i]);svig.innerHTML=h;}
+
+  var tg=document.getElementById('teamGrid');
+  if(tg){var h='';for(var i=0;i<TEAM.length;i++)h+=teamCard(TEAM[i]);tg.innerHTML=h;}
+  var atg=document.getElementById('aboutTeamGrid');
+  if(atg){var h='';for(var i=0;i<TEAM.length;i++)h+=teamCard(TEAM[i]);atg.innerHTML=h;}
+
+  var stg=document.getElementById('staffTeamGrid');
+  if(stg){var h='';for(var i=0;i<4;i++)h+=teamCard(TEAM[i]);stg.innerHTML=h;}
+
+  var sg=document.getElementById('staffGrid');
+  if(sg){var h='';for(var i=0;i<STAFF_ROLES.length;i++)h+=staffCard(STAFF_ROLES[i]);sg.innerHTML=h;}
+
+  var th=document.getElementById('testiHome');
+  if(th){var h='';for(var i=0;i<6;i++)h+='<div class="tc"><div class="tcq">&ldquo;</div><div class="tcs">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>'+TESTS[i].text+'</p><div class="tca"><div class="tav">'+TESTS[i].init+'</div><div><strong>'+TESTS[i].nm+'</strong><small>'+TESTS[i].role+'</small></div></div></div>';th.innerHTML=h;}
+
+  // FAQ on pricing page
+  var fw=document.getElementById('faqWrap');
+  if(fw){var h='';for(var i=0;i<FAQS.length;i++)h+='<div class="fi'+(i===0?' on':'')+'" onclick="this.classList.toggle(\'on\')"><div class="fq">'+FAQS[i].q+'<i class="fa fa-plus"></i></div><div class="fans"><p>'+FAQS[i].a+'</p></div></div>';fw.innerHTML=h;}
+
+  var fts=['ftHome','ftSvc','ftSpec','ftStaff','ftAbout','ftCont'];
+  for(var i=0;i<fts.length;i++){var el=document.getElementById(fts[i]);if(el)el.innerHTML=ftrHTML();}
+  renderSpecContent();
+}
+
+// PAGE ROUTER
+function go(id){
+  document.querySelectorAll('.page').forEach(function(p){p.classList.remove('active');});
+  document.getElementById(id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+  cdd();setTimeout(initRv,80);
+}
+function tmob(){document.getElementById('mob').classList.toggle('open');}
+
+// DROPDOWNS
+function tdd(btn){cdd(btn);btn.classList.toggle('on');var dd=btn.nextElementSibling;if(dd)dd.classList.toggle('on');}
+function cdd(ex){document.querySelectorAll('.ddt').forEach(function(b){if(b!==ex){b.classList.remove('on');var d=b.nextElementSibling;if(d)d.classList.remove('on');}});}
+document.addEventListener('click',function(e){if(!e.target.closest('.nl'))cdd();});
+
+// TYPING
+var tw=['Harder For You.','Without Denials.','Across USA & Canada.','That Maximizes Revenue.'];
+var wi=0,ci=0,dl=false;
+function type(){var el=document.getElementById('tw');if(!el)return;var w=tw[wi];if(!dl){ci++;el.textContent=w.slice(0,ci);if(ci===w.length){dl=true;setTimeout(type,1800);return;}}else{ci--;el.textContent=w.slice(0,ci);if(ci===0){dl=false;wi=(wi+1)%tw.length;}}setTimeout(type,dl?48:88);}
+setTimeout(type,900);
+
+// SCROLL
+window.addEventListener('scroll',function(){document.getElementById('st').classList.toggle('show',window.scrollY>500);});
+
+// COUNTERS
+var cDone=false;
+var cObs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(!e.isIntersecting||cDone)return;cDone=true;e.target.querySelectorAll('.sv').forEach(function(el){var t=parseInt(el.getAttribute('data-t')),s=el.getAttribute('data-s')||'',pre=el.getAttribute('data-pre')||'',n=0,step=Math.ceil(t/55);var tm=setInterval(function(){n=Math.min(n+step,t);el.textContent=pre+n+s;if(n>=t)clearInterval(tm);},28);});cObs.unobserve(e.target);});},{threshold:.3});
+var sb=document.querySelector('.statsbar');if(sb)cObs.observe(sb);
+
+// REVEAL
+var rvO;
+function initRv(){if(rvO)rvO.disconnect();rvO=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add('vis');});},{threshold:.07});document.querySelectorAll('.rv').forEach(function(el){el.classList.remove('vis');rvO.observe(el);});}
+
+// FORM
+function submitForm(){
+  var req=['fn','ln','em','cy','spec','msg'];
+  for(var i=0;i<req.length;i++){var el=document.getElementById(req[i]);if(!el||!el.value.trim()){alert('Please fill in all required fields.');return;}}
+  var em=document.getElementById('em').value;
+  document.getElementById('cformInner').style.display='none';
+  document.getElementById('fsuc').style.display='block';
+  document.getElementById('sentEm').textContent=em;
+}
+
+// MODAL
+document.getElementById('mwrap').addEventListener('click',function(e){if(e.target===this){this.classList.remove('open');document.body.style.overflow='';}});
+document.getElementById('mcls').addEventListener('click',function(){document.getElementById('mwrap').classList.remove('open');document.body.style.overflow='';});
+
+renderAll();initRv();
+</script>
+</body>
+</html>
